@@ -19191,22 +19191,22 @@ season,game_type,player_id,player,position,team,games,pass_att,completions,pass_
 2026,regular,00-0038547,Luke Schoonmaker,TE,DAL,5,0,0,0,0,0,0,0,0,6,5,48,0
 2026,regular,00-0039410,Ryan Flournoy,WR,DAL,11,0,0,0,0,0,1,3,0,55,39,477,3
 2026,regular,00-0037120,Tyler Goodson,RB,DAL,6,0,0,0,0,0,40,163,0,8,4,23,0
-2026,regular,00-0036422,Adam Trautman,TE,DEN,6,0,0,0,0,0,0,0,0,11,7,56,1
-2026,regular,00-0039732,Bo Nix,QB,DEN,10,322,193,1955,12,5,43,121,2,0,0,0,0
-2026,regular,00-0039703,Cody Schrader,RB,DEN,3,0,0,0,0,0,1,3,0,0,0,0,0
-2026,regular,00-0034348,Courtland Sutton,WR,DEN,10,0,0,0,0,0,0,0,0,48,25,266,2
-2026,regular,00-0033881,Evan Engram,TE,DEN,10,0,0,0,0,0,0,0,0,38,23,243,1
+2026,regular,00-0036422,Adam Trautman,TE,DEN,7,0,0,0,0,0,0,0,0,13,9,73,1
+2026,regular,00-0039732,Bo Nix,QB,DEN,11,362,215,2124,12,7,44,128,2,0,0,0,0
+2026,regular,00-0039703,Cody Schrader,RB,DEN,4,0,0,0,0,0,8,30,0,0,0,0,0
+2026,regular,00-0034348,Courtland Sutton,WR,DEN,11,0,0,0,0,0,0,0,0,56,26,270,2
+2026,regular,00-0033881,Evan Engram,TE,DEN,11,0,0,0,0,0,0,0,0,40,23,243,1
 2026,regular,00-0036158,J.K. Dobbins,RB,DEN,10,0,0,0,0,0,99,324,3,10,9,31,0
-2026,regular,00-0036613,Jaylen Waddle,WR,DEN,10,0,0,0,0,0,2,23,0,58,33,398,2
-2026,regular,00-0041496,Jonah Coleman,RB,DEN,6,0,0,0,0,0,71,302,6,19,17,146,0
+2026,regular,00-0036613,Jaylen Waddle,WR,DEN,11,0,0,0,0,0,2,23,0,66,38,451,2
+2026,regular,00-0041496,Jonah Coleman,RB,DEN,7,0,0,0,0,0,86,328,6,29,25,192,0
 2026,regular,00-0041292,Kolbe Katsis,WR,DEN,1,0,0,0,0,0,0,0,0,0,0,0,0
 2026,regular,00-0035406,Lil'Jordan Humphrey,WR,DEN,4,0,0,0,0,0,0,0,0,5,3,23,0
-2026,regular,00-0038976,Marvin Mims Jr.,WR,DEN,8,0,0,0,0,0,6,41,0,18,11,128,0
-2026,regular,00-0038783,Nate Adkins,TE,DEN,7,0,0,0,0,0,1,6,0,9,7,47,3
-2026,regular,00-0040134,Pat Bryant,WR,DEN,6,0,0,0,0,0,1,16,0,21,16,221,2
+2026,regular,00-0038976,Marvin Mims Jr.,WR,DEN,9,0,0,0,0,0,7,39,0,18,11,128,0
+2026,regular,00-0038783,Nate Adkins,TE,DEN,8,0,0,0,0,0,1,6,0,11,8,53,3
+2026,regular,00-0040134,Pat Bryant,WR,DEN,7,0,0,0,0,0,1,16,0,28,20,263,2
 2026,regular,00-0040730,RJ Harvey,RB,DEN,6,0,0,0,0,0,24,87,1,28,25,217,1
-2026,regular,00-0039868,Troy Franklin,WR,DEN,9,0,0,0,0,0,1,5,0,17,9,100,0
-2026,regular,00-0037085,Tyler Badie,RB,DEN,5,0,0,0,0,0,6,22,0,7,6,67,0
+2026,regular,00-0039868,Troy Franklin,WR,DEN,10,0,0,0,0,0,1,5,0,18,10,101,0
+2026,regular,00-0037085,Tyler Badie,RB,DEN,6,0,0,0,0,0,7,33,0,7,6,67,0
 2026,regular,00-0036963,Amon-Ra St. Brown,WR,DET,11,0,0,0,0,0,2,9,0,107,77,938,8
 2026,regular,00-0036754,Brock Wright,TE,DET,8,0,0,0,0,0,0,0,0,11,9,84,0
 2026,regular,00-0031763,DeAndre Carter,WR,DET,6,0,0,0,0,0,0,0,0,1,1,5,0
@@ -19514,20 +19514,20 @@ season,game_type,player_id,player,position,team,games,pass_att,completions,pass_
 2026,regular,00-0036862,Ben Skowronek,WR,PIT,5,0,0,0,0,0,0,0,0,5,4,32,1
 2026,regular,00-0037382,Brandon Johnson,WR,PIT,1,0,0,0,0,0,0,0,0,1,1,9,0
 2026,regular,00-0036775,Brandon Smith,WR,PIT,3,0,0,0,0,0,0,0,0,5,4,39,0
-2026,regular,00-0035640,DK Metcalf,WR,PIT,10,0,0,0,0,0,1,11,0,74,36,434,2
+2026,regular,00-0035640,DK Metcalf,WR,PIT,11,0,0,0,0,0,1,11,0,78,39,470,3
 2026,regular,00-0038558,Darnell Washington,TE,PIT,10,0,0,0,0,0,0,0,0,34,23,281,3
 2026,regular,00-0041490,Eli Heidenreich,RB,PIT,2,0,0,0,0,0,0,0,0,0,0,0,0
-2026,regular,00-0041489,Germie Bernard,WR,PIT,9,0,0,0,0,0,2,14,0,55,38,324,1
-2026,regular,00-0037228,Jaylen Warren,RB,PIT,10,0,0,0,0,0,135,747,2,45,32,321,1
+2026,regular,00-0041489,Germie Bernard,WR,PIT,10,0,0,0,0,0,2,14,0,57,39,382,1
+2026,regular,00-0037228,Jaylen Warren,RB,PIT,11,0,0,0,0,0,155,793,2,47,33,321,1
 2026,regular,00-0041397,Kaden Wetjen,WR,PIT,9,0,0,0,0,0,0,0,0,0,0,0,0
-2026,regular,00-0038409,Lew Nichols III,RB,PIT,7,0,0,0,0,0,8,49,0,1,1,2,0
-2026,regular,00-0034771,Mason Rudolph,QB,PIT,3,4,1,2,0,0,4,10,0,0,0,0,0
-2026,regular,00-0040618,Max Hurleman,WR,PIT,1,0,0,0,0,0,0,0,0,7,6,61,1
-2026,regular,00-0036252,Michael Pittman,WR,PIT,3,0,0,0,0,0,0,0,0,12,7,89,0
-2026,regular,00-0036894,Pat Freiermuth,TE,PIT,10,0,0,0,0,0,5,6,1,43,32,309,5
-2026,regular,00-0036139,Rico Dowdle,RB,PIT,7,0,0,0,0,0,56,215,1,24,19,109,0
+2026,regular,00-0038409,Lew Nichols III,RB,PIT,8,0,0,0,0,0,8,49,0,1,1,2,0
+2026,regular,00-0034771,Mason Rudolph,QB,PIT,4,19,10,144,1,0,4,10,0,0,0,0,0
+2026,regular,00-0040618,Max Hurleman,WR,PIT,2,0,0,0,0,0,0,0,0,7,6,61,1
+2026,regular,00-0036252,Michael Pittman,WR,PIT,4,0,0,0,0,0,0,0,0,14,8,96,0
+2026,regular,00-0036894,Pat Freiermuth,TE,PIT,11,0,0,0,0,0,5,6,1,44,33,310,5
+2026,regular,00-0036139,Rico Dowdle,RB,PIT,8,0,0,0,0,0,67,286,1,25,20,112,0
 2026,regular,00-0033757,Robert Tonyan,TE,PIT,2,0,0,0,0,0,0,0,0,2,1,2,0
-2026,regular,00-0039739,Roman Wilson,WR,PIT,6,0,0,0,0,0,0,0,0,31,17,231,2
+2026,regular,00-0039739,Roman Wilson,WR,PIT,7,0,0,0,0,0,0,0,0,32,18,268,2
 2026,regular,00-0035594,Travis Homer,RB,PIT,6,0,0,0,0,0,6,15,0,0,0,0,0
 2026,regular,00-0039793,AJ Barner,TE,SEA,10,0,0,0,0,0,7,8,2,41,26,229,1
 2026,regular,00-0038488,Brady Russell,RB,SEA,7,0,0,0,0,0,0,0,0,3,3,40,0
