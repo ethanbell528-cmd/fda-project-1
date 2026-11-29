@@ -1096,9 +1096,9 @@
    "homeStarter": "8471734",
    "awayStarter": null,
    "expected": {
-    "margin": -0.63288786153,
-    "total": 6.44299109226,
-    "pH": 0.381649179088
+    "margin": -0.633179289816,
+    "total": 6.441373583997,
+    "pH": 0.381635953628
    }
   },
   {
@@ -1109,9 +1109,9 @@
    "homeStarter": "8475311",
    "awayStarter": "8476434",
    "expected": {
-    "margin": 0.960744224969,
-    "total": 6.394386935899,
-    "pH": 0.691583430124
+    "margin": 0.973413245038,
+    "total": 6.395732451154,
+    "pH": 0.687906336793
    }
   },
   {
@@ -1122,9 +1122,9 @@
    "homeStarter": "8475831",
    "awayStarter": "8476945",
    "expected": {
-    "margin": -1.182700333744,
-    "total": 6.538373747666,
-    "pH": 0.291112099274
+    "margin": -1.182991762031,
+    "total": 6.536756239403,
+    "pH": 0.291100534234
    }
   },
   {
@@ -1135,9 +1135,9 @@
    "homeStarter": "8476412",
    "awayStarter": null,
    "expected": {
-    "margin": 0.166472579386,
-    "total": 6.022253726535,
-    "pH": 0.543129584317
+    "margin": 0.1661811511,
+    "total": 6.020636218272,
+    "pH": 0.543115678006
    }
   },
   {
@@ -1148,9 +1148,9 @@
    "homeStarter": "8476932",
    "awayStarter": "8477970",
    "expected": {
-    "margin": -0.678250717849,
-    "total": 6.289588856394,
-    "pH": 0.379764737771
+    "margin": -0.678542146135,
+    "total": 6.287971348131,
+    "pH": 0.379751537508
    }
   },
   {
@@ -1161,9 +1161,9 @@
    "homeStarter": "8477465",
    "awayStarter": "8478024",
    "expected": {
-    "margin": 0.69411822247,
-    "total": 6.429422760483,
-    "pH": 0.639812168101
+    "margin": 0.68865324774,
+    "total": 6.390866136466,
+    "pH": 0.640177346876
    }
   },
   {
@@ -1174,9 +1174,9 @@
    "homeStarter": "8477968",
    "awayStarter": null,
    "expected": {
-    "margin": -0.239683941508,
-    "total": 5.99268490167,
-    "pH": 0.461257007972
+    "margin": -0.239975369794,
+    "total": 5.991067393407,
+    "pH": 0.461243081597
    }
   },
   {
@@ -1187,9 +1187,9 @@
    "homeStarter": "8478009",
    "awayStarter": "8479292",
    "expected": {
-    "margin": 1.029674117337,
-    "total": 6.473304550682,
-    "pH": 0.691345498589
+    "margin": 1.029382689051,
+    "total": 6.471687042419,
+    "pH": 0.69133353981
    }
   },
   {
@@ -1200,9 +1200,9 @@
    "homeStarter": "8478470",
    "awayStarter": "8479496",
    "expected": {
-    "margin": 0.156809502833,
-    "total": 6.781691242455,
-    "pH": 0.530294532789
+    "margin": 0.156518074547,
+    "total": 6.780073734192,
+    "pH": 0.530280573673
    }
   },
   {
@@ -1213,13 +1213,13 @@
    "homeStarter": "8479193",
    "awayStarter": null,
    "expected": {
-    "margin": -0.01707967082,
-    "total": 6.598452988333,
-    "pH": 0.496390054083
+    "margin": -0.017371099107,
+    "total": 6.59683548007,
+    "pH": 0.496376044291
    }
   }
  ],
- "json_vs_sklearn_max_abs_diff_pH": 1.024021525575236e-06,
+ "json_vs_sklearn_max_abs_diff_pH": 1.0240215252421692e-06,
  "notes": [
   "Holdout seasons were never used to choose Elo constants, features or coefficients.",
   "Elo constants were chosen on seasons 1992-2019 (mean squared error of Elo expected score).",

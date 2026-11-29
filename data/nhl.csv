@@ -87231,3 +87231,5 @@ game_id,date,season,season_label,sport,game_type,team,opponent,home_away,score_f
 2026020425,2026-11-28,2026,2026-27,nhl,regular,COL,SJS,H,6,3,W,3,9,REG,,,,,,,,,
 2026020426,2026-11-28,2026,2026-27,nhl,regular,ANA,LAK,A,4,5,L,-1,9,REG,,,,,,,,,
 2026020426,2026-11-28,2026,2026-27,nhl,regular,LAK,ANA,H,5,4,W,1,9,REG,,,,,,,,,
+2026020427,2026-11-28,2026,2026-27,nhl,regular,EDM,SEA,A,3,2,W,1,5,OT,,,,,,,,,
+2026020427,2026-11-28,2026,2026-27,nhl,regular,SEA,EDM,H,2,3,L,-1,5,OT,,,,,,,,,
