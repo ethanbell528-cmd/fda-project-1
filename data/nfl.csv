@@ -19249,6 +19249,8 @@ game_id,date,season,season_label,sport,game_type,team,opponent,home_away,score_f
 2026_12_ATL_MIN,2026-11-29,2026,2026,nfl,regular,MIN,ATL,H,28,14,W,14,42,REG,-6.5,41.5,-316.0,,,0.73,cover,over,1.0
 2026_12_BAL_HOU,2026-11-29,2026,2026,nfl,regular,BAL,HOU,A,23,26,L,-3,49,OT,6.5,47.5,246.0,,,0.2778,cover,over,0.0
 2026_12_BAL_HOU,2026-11-29,2026,2026,nfl,regular,HOU,BAL,H,26,23,W,3,49,OT,-6.5,47.5,-302.0,,,0.7222,miss,over,1.0
+2026_12_LV_CLE,2026-11-29,2026,2026,nfl,regular,LV,CLE,A,16,13,W,3,29,REG,6.5,37.5,228.0,,,0.2929,cover,under,0.0
+2026_12_LV_CLE,2026-11-29,2026,2026,nfl,regular,CLE,LV,H,13,16,L,-3,29,REG,-6.5,37.5,-279.0,,,0.7071,miss,under,1.0
 2026_12_NE_LAC,2026-11-29,2026,2026,nfl,regular,NE,LAC,A,35,10,W,25,45,REG,-3.0,36.5,-178.0,,,0.6155,cover,over,1.0
 2026_12_NE_LAC,2026-11-29,2026,2026,nfl,regular,LAC,NE,H,10,35,L,-25,45,REG,3.0,36.5,150.0,,,0.3845,miss,over,0.0
 2026_12_NO_CIN,2026-11-29,2026,2026,nfl,regular,NO,CIN,A,9,19,L,-10,28,REG,9.5,47.5,378.0,,,0.2012,miss,under,0.0

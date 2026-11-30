@@ -12813,3 +12813,13 @@ epl_2026_tottenham_ipswich,2026-11-21,2026,R,Tottenham,Ipswich,2,0,0,0.5904,0.24
 epl_2026_hull_brighton,2026-11-22,2026,R,Hull,Brighton,2,0,0,0.1949,0.2938,-0.74,2.56,1431.6,1589.6,1.25,2.5,6.31,4.47,1.48,current
 epl_2026_liverpool_man-united,2026-11-22,2026,R,Liverpool,Man United,4,0,0,0.5327,0.2515,0.65,2.93,1578.2,1520.5,-0.5,2.5,1.76,4.12,4.01,current
 epl_2026_brentford_everton,2026-11-23,2026,R,Brentford,Everton,4,0,0,0.4992,0.2724,0.54,2.71,1531.1,1508.8,-0.5,2.5,2.1,3.43,3.41,current
+epl_2026_nott-m-forest_chelsea,2026-11-27,2026,R,Nott'm Forest,Chelsea,3,2,0,0.4469,0.2681,0.26,2.74,1490.3,1507.6,0.0,2.5,2.4,3.47,2.81,current
+epl_2026_ipswich_aston-villa,2026-11-28,2026,R,Ipswich,Aston Villa,2,2,0,0.2357,0.2867,-0.55,2.65,1392.9,1531.7,0.5,2.5,3.25,3.66,2.09,current
+epl_2026_leeds_coventry,2026-11-28,2026,R,Leeds,Coventry,3,0,0,0.6096,0.2336,0.93,2.79,1518.8,1430.9,-1.25,2.5,1.44,4.42,6.75,current
+epl_2026_man-united_brentford,2026-11-28,2026,R,Man United,Brentford,0,4,0,0.3911,0.2953,0.12,2.83,1510.7,1542.6,-0.25,2.5,2.24,3.68,2.87,current
+epl_2026_arsenal_man-city,2026-11-29,2026,R,Arsenal,Man City,2,2,0,0.4875,0.254,0.45,2.89,1664.7,1629.4,-0.5,2.5,2.03,3.71,3.36,current
+epl_2026_brighton_newcastle,2026-11-29,2026,R,Brighton,Newcastle,0,1,0,0.5998,0.2271,0.91,2.87,1575.4,1502.7,-1.0,2.5,1.6,4.31,4.91,current
+epl_2026_crystal-palace_hull,2026-11-29,2026,R,Crystal Palace,Hull,2,3,0,0.3992,0.3256,0.18,2.64,1436.9,1445.9,-0.5,2.5,1.88,3.66,3.89,current
+epl_2026_everton_liverpool,2026-11-29,2026,R,Everton,Liverpool,1,1,0,0.2883,0.2919,-0.3,2.67,1497.4,1588.0,0.75,2.5,4.37,3.99,1.71,current
+epl_2026_fulham_bournemouth,2026-11-29,2026,R,Fulham,Bournemouth,1,2,0,0.3593,0.2644,-0.05,2.65,1496.9,1560.1,0.25,2.5,2.8,3.36,2.43,current
+epl_2026_sunderland_tottenham,2026-11-29,2026,R,Sunderland,Tottenham,0,2,0,0.3771,0.2948,0.05,2.51,1452.0,1482.3,0.5,2.5,3.73,3.43,2.0,current

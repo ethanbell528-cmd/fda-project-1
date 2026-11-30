@@ -611,63 +611,63 @@
    "by_role": {
     "QB": {
      "pass_yds": {
-      "n": 359,
-      "mae_formula": 67.592,
-      "mae_season_to_date_avg": 70.6309
+      "n": 361,
+      "mae_formula": 67.7648,
+      "mae_season_to_date_avg": 70.6117
      },
      "pass_td": {
-      "n": 359,
-      "mae_formula": 0.9031,
-      "mae_season_to_date_avg": 0.9875
+      "n": 361,
+      "mae_formula": 0.9011,
+      "mae_season_to_date_avg": 0.9845
      },
      "int": {
-      "n": 359,
-      "mae_formula": 0.6387,
-      "mae_season_to_date_avg": 0.6211
+      "n": 361,
+      "mae_formula": 0.6389,
+      "mae_season_to_date_avg": 0.6189
      },
      "rush_yds": {
-      "n": 359,
-      "mae_formula": 12.0395,
-      "mae_season_to_date_avg": 12.2161
+      "n": 361,
+      "mae_formula": 12.033,
+      "mae_season_to_date_avg": 12.1842
      }
     },
     "RB": {
      "rush_yds": {
-      "n": 868,
-      "mae_formula": 20.7456,
-      "mae_season_to_date_avg": 20.3733
+      "n": 874,
+      "mae_formula": 20.6506,
+      "mae_season_to_date_avg": 20.2694
      },
      "rush_td": {
-      "n": 868,
-      "mae_formula": 0.3442,
-      "mae_season_to_date_avg": 0.3418
+      "n": 874,
+      "mae_formula": 0.3428,
+      "mae_season_to_date_avg": 0.3403
      },
      "rec": {
-      "n": 868,
-      "mae_formula": 1.1377,
-      "mae_season_to_date_avg": 1.1922
+      "n": 874,
+      "mae_formula": 1.1348,
+      "mae_season_to_date_avg": 1.1903
      },
      "rec_yds": {
-      "n": 868,
-      "mae_formula": 10.6988,
-      "mae_season_to_date_avg": 11.1173
+      "n": 874,
+      "mae_formula": 10.6868,
+      "mae_season_to_date_avg": 11.1017
      }
     },
     "WR/TE": {
      "rec": {
-      "n": 2176,
-      "mae_formula": 1.3293,
-      "mae_season_to_date_avg": 1.3865
+      "n": 2188,
+      "mae_formula": 1.3292,
+      "mae_season_to_date_avg": 1.3859
      },
      "rec_yds": {
-      "n": 2176,
-      "mae_formula": 19.2186,
-      "mae_season_to_date_avg": 20.2075
+      "n": 2188,
+      "mae_formula": 19.2151,
+      "mae_season_to_date_avg": 20.1962
      },
      "rec_td": {
-      "n": 2176,
-      "mae_formula": 0.298,
-      "mae_season_to_date_avg": 0.2996
+      "n": 2188,
+      "mae_formula": 0.2978,
+      "mae_season_to_date_avg": 0.2994
      }
     }
    }
@@ -1083,9 +1083,9 @@
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": -5.826257007322,
-     "total": 43.098387875039,
-     "pH": 0.325957325826
+     "margin": -2.465658159352,
+     "total": 43.156292624257,
+     "pH": 0.41744135972
     }
    },
    {
@@ -1096,9 +1096,9 @@
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 6.044415896188,
-     "total": 49.806751466159,
-     "pH": 0.677380330273
+     "margin": 6.05386820969,
+     "total": 49.795050842435,
+     "pH": 0.677710862413
     }
    },
    {
@@ -1109,9 +1109,9 @@
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 13.610289094252,
-     "total": 46.359931144125,
-     "pH": 0.851533530503
+     "margin": 13.619741407754,
+     "total": 46.348230520401,
+     "pH": 0.851724694466
     }
    },
    {
@@ -1122,9 +1122,9 @@
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": -0.999202047435,
-     "total": 44.96469689991,
-     "pH": 0.46950039728
+     "margin": -0.989749733932,
+     "total": 44.952996276186,
+     "pH": 0.469877229361
     }
    },
    {
@@ -1135,9 +1135,9 @@
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 9.517800978874,
-     "total": 44.083438407597,
-     "pH": 0.73811140888
+     "margin": 9.527253292376,
+     "total": 44.071737783873,
+     "pH": 0.738403749308
     }
    },
    {
@@ -1148,9 +1148,9 @@
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 11.143429325325,
-     "total": 43.56677935189,
-     "pH": 0.810602944081
+     "margin": 11.152881638827,
+     "total": 43.555078728165,
+     "pH": 0.810835102358
     }
    },
    {
@@ -1161,9 +1161,9 @@
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 1.886580505882,
-     "total": 46.748938159847,
-     "pH": 0.5566300874
+     "margin": 1.603133766632,
+     "total": 46.429248210583,
+     "pH": 0.552056444594
     }
    },
    {
@@ -1174,9 +1174,9 @@
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": -3.733688447978,
-     "total": 49.416431978068,
-     "pH": 0.369085312759
+     "margin": -3.724236134475,
+     "total": 49.404731354343,
+     "pH": 0.369437675702
     }
    },
    {
@@ -1187,9 +1187,9 @@
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": -1.764480320691,
-     "total": 44.891424155686,
-     "pH": 0.440979874617
+     "margin": -1.755028007189,
+     "total": 44.879723531962,
+     "pH": 0.441352859986
     }
    },
    {
@@ -1200,9 +1200,9 @@
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 9.835388082099,
-     "total": 43.912068335472,
-     "pH": 0.785260631265
+     "margin": 9.844840395601,
+     "total": 43.900367711748,
+     "pH": 0.785515634043
     }
    }
   ],
@@ -1218,7 +1218,7 @@
  },
  "nba": {
   "sport": "nba",
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-11-29",
   "edge_threshold": 0.03,
   "train_seasons": "1992-2023",
   "train_games": 40187,
@@ -2364,131 +2364,131 @@
    {
     "home": "ATL",
     "away": "DEN",
-    "date": "2026-12-01",
-    "neutral": false,
-    "homeStarter": null,
-    "awayStarter": null,
-    "expected": {
-     "margin": 2.525281382038,
-     "total": 228.765351195251,
-     "pH": 0.586101314267
-    }
-   },
-   {
-    "home": "CHA",
-    "away": "HOU",
     "date": "2026-12-02",
     "neutral": false,
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": -5.539088455549,
-     "total": 224.613544979017,
-     "pH": 0.281254351179
+     "margin": 4.531150213349,
+     "total": 229.901833684859,
+     "pH": 0.656525252225
     }
    },
    {
-    "home": "DAL",
-    "away": "LAL",
+    "home": "CHA",
+    "away": "HOU",
     "date": "2026-12-03",
     "neutral": false,
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": -0.776458129055,
-     "total": 225.334799151453,
-     "pH": 0.461533893881
+     "margin": -5.49606092467,
+     "total": 224.80263951713,
+     "pH": 0.285018659092
     }
    },
    {
-    "home": "GSW",
-    "away": "MIL",
+    "home": "DAL",
+    "away": "LAL",
     "date": "2026-12-04",
     "neutral": false,
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 5.624376666563,
-     "total": 223.218028591998,
-     "pH": 0.71585056771
+     "margin": -1.419534312986,
+     "total": 222.893194622695,
+     "pH": 0.437407631949
+    }
+   },
+   {
+    "home": "GSW",
+    "away": "MIL",
+    "date": "2026-12-05",
+    "neutral": false,
+    "homeStarter": null,
+    "awayStarter": null,
+    "expected": {
+     "margin": 5.60487956936,
+     "total": 221.20002601471,
+     "pH": 0.716885220914
     }
    },
    {
     "home": "LAC",
     "away": "NYK",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "neutral": true,
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": -9.884789975311,
-     "total": 217.800478852712,
-     "pH": 0.165872613829
+     "margin": -8.318834420153,
+     "total": 216.925205689764,
+     "pH": 0.199002579224
     }
    },
    {
     "home": "MIA",
     "away": "PHI",
-    "date": "2026-12-06",
-    "neutral": false,
-    "homeStarter": null,
-    "awayStarter": null,
-    "expected": {
-     "margin": 2.679757213276,
-     "total": 235.210559712686,
-     "pH": 0.585427638148
-    }
-   },
-   {
-    "home": "NOP",
-    "away": "SAC",
     "date": "2026-12-07",
     "neutral": false,
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 1.970741396754,
-     "total": 226.50049205913,
-     "pH": 0.585371808623
+     "margin": 3.163843675627,
+     "total": 236.511358757937,
+     "pH": 0.603803031109
     }
    },
    {
-    "home": "ORL",
-    "away": "UTA",
+    "home": "NOP",
+    "away": "SAC",
     "date": "2026-12-08",
     "neutral": false,
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 6.939463803539,
-     "total": 220.066134735734,
-     "pH": 0.754953075211
+     "margin": 3.323892170263,
+     "total": 225.13246670193,
+     "pH": 0.625344913497
     }
    },
    {
-    "home": "POR",
-    "away": "BKN",
+    "home": "ORL",
+    "away": "UTA",
     "date": "2026-12-09",
     "neutral": false,
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 14.499847345559,
-     "total": 228.627360321839,
-     "pH": 0.899250943501
+     "margin": 7.184397386696,
+     "total": 217.69452278965,
+     "pH": 0.762192862437
     }
    },
    {
-    "home": "TOR",
-    "away": "CHI",
+    "home": "POR",
+    "away": "BKN",
     "date": "2026-12-10",
     "neutral": false,
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 3.832082959754,
-     "total": 225.11532841278,
-     "pH": 0.632574077421
+     "margin": 14.144836433931,
+     "total": 228.405385233833,
+     "pH": 0.895608018294
+    }
+   },
+   {
+    "home": "TOR",
+    "away": "CHI",
+    "date": "2026-12-11",
+    "neutral": false,
+    "homeStarter": null,
+    "awayStarter": null,
+    "expected": {
+     "margin": 4.545833796266,
+     "total": 224.887666564049,
+     "pH": 0.658630646191
     }
    }
   ],
@@ -4942,7 +4942,7 @@
  },
  "epl": {
   "sport": "epl",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-11-29",
   "edge_threshold": 0.03,
   "train_seasons": "1995-2023",
   "train_games": 11020,
@@ -5994,151 +5994,151 @@
    {
     "home": "Arsenal",
     "away": "Coventry",
-    "date": "2026-11-26",
-    "neutral": false,
-    "homeStarter": null,
-    "awayStarter": null,
-    "expected": {
-     "margin": 1.754384756254,
-     "total": 2.932745453304,
-     "pH": 0.766294713083,
-     "pD": 0.171408137616,
-     "pA": 0.062297149302
-    }
-   },
-   {
-    "home": "Brentford",
-    "away": "Fulham",
-    "date": "2026-11-27",
-    "neutral": false,
-    "homeStarter": null,
-    "awayStarter": null,
-    "expected": {
-     "margin": 0.734739669202,
-     "total": 2.696343567321,
-     "pH": 0.552796420402,
-     "pD": 0.240904677542,
-     "pA": 0.206298902056
-    }
-   },
-   {
-    "home": "Chelsea",
-    "away": "Leeds",
-    "date": "2026-11-28",
-    "neutral": false,
-    "homeStarter": null,
-    "awayStarter": null,
-    "expected": {
-     "margin": 0.277246599677,
-     "total": 2.707892691037,
-     "pH": 0.42337136963,
-     "pD": 0.291325984377,
-     "pA": 0.285302645993
-    }
-   },
-   {
-    "home": "Everton",
-    "away": "Man United",
-    "date": "2026-11-29",
-    "neutral": false,
-    "homeStarter": null,
-    "awayStarter": null,
-    "expected": {
-     "margin": 0.204852601097,
-     "total": 2.752402708806,
-     "pH": 0.420051416863,
-     "pD": 0.277504361845,
-     "pA": 0.302444221292
-    }
-   },
-   {
-    "home": "Ipswich",
-    "away": "Sunderland",
-    "date": "2026-11-30",
-    "neutral": true,
-    "homeStarter": null,
-    "awayStarter": null,
-    "expected": {
-     "margin": -0.474086397694,
-     "total": 2.53961857691,
-     "pH": 0.246684628544,
-     "pD": 0.263902150126,
-     "pA": 0.48941322133
-    }
-   },
-   {
-    "home": "Man City",
-    "away": "Wolves",
-    "date": "2026-12-01",
-    "neutral": false,
-    "homeStarter": null,
-    "awayStarter": null,
-    "expected": {
-     "margin": 1.855416691815,
-     "total": 2.910027395327,
-     "pH": 0.779080267338,
-     "pD": 0.162824130512,
-     "pA": 0.05809560215
-    }
-   },
-   {
-    "home": "Nott'm Forest",
-    "away": "Bournemouth",
     "date": "2026-12-02",
     "neutral": false,
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": -0.048890664122,
-     "total": 2.726196665968,
-     "pH": 0.358472441482,
-     "pD": 0.261385024959,
-     "pA": 0.380142533559
+     "margin": 1.853640549245,
+     "total": 2.93063746715,
+     "pH": 0.785119473282,
+     "pD": 0.159240775107,
+     "pA": 0.05563975161
     }
    },
    {
-    "home": "West Ham",
-    "away": "Burnley",
+    "home": "Brentford",
+    "away": "Fulham",
     "date": "2026-12-03",
     "neutral": false,
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 0.848947718178,
-     "total": 2.738267265464,
-     "pH": 0.572384490467,
-     "pD": 0.25555935646,
-     "pA": 0.172056153073
+     "margin": 0.941431353703,
+     "total": 2.814618095594,
+     "pH": 0.611130588244,
+     "pD": 0.222346469306,
+     "pA": 0.16652294245
     }
    },
    {
-    "home": "Aston Villa",
-    "away": "Crystal Palace",
+    "home": "Chelsea",
+    "away": "Leeds",
     "date": "2026-12-04",
     "neutral": false,
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 1.014143640677,
-     "total": 2.90556899046,
-     "pH": 0.625697385607,
-     "pD": 0.226823707954,
-     "pA": 0.147478906439
+     "margin": 0.280155044635,
+     "total": 2.783423922147,
+     "pH": 0.428220918466,
+     "pD": 0.289751806193,
+     "pA": 0.28202727534
     }
    },
    {
-    "home": "Brighton",
-    "away": "Hull",
+    "home": "Everton",
+    "away": "Man United",
     "date": "2026-12-05",
     "neutral": false,
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 1.204620988243,
-     "total": 2.826920251167,
-     "pH": 0.656115944545,
-     "pD": 0.225743793154,
-     "pA": 0.118140262301
+     "margin": 0.32116161521,
+     "total": 2.778734284414,
+     "pH": 0.450988810591,
+     "pD": 0.267706636031,
+     "pA": 0.281304553377
+    }
+   },
+   {
+    "home": "Ipswich",
+    "away": "Sunderland",
+    "date": "2026-12-06",
+    "neutral": true,
+    "homeStarter": null,
+    "awayStarter": null,
+    "expected": {
+     "margin": -0.34085922678,
+     "total": 2.569788688692,
+     "pH": 0.274243536738,
+     "pD": 0.267045548011,
+     "pA": 0.458710915251
+    }
+   },
+   {
+    "home": "Man City",
+    "away": "Wolves",
+    "date": "2026-12-07",
+    "neutral": false,
+    "homeStarter": null,
+    "awayStarter": null,
+    "expected": {
+     "margin": 1.901646136985,
+     "total": 2.920602310143,
+     "pH": 0.788231586064,
+     "pD": 0.155980910269,
+     "pA": 0.055787503667
+    }
+   },
+   {
+    "home": "Nott'm Forest",
+    "away": "Bournemouth",
+    "date": "2026-12-08",
+    "neutral": false,
+    "homeStarter": null,
+    "awayStarter": null,
+    "expected": {
+     "margin": -0.010536773743,
+     "total": 2.806353212362,
+     "pH": 0.370332031196,
+     "pD": 0.258465635362,
+     "pA": 0.371202333441
+    }
+   },
+   {
+    "home": "West Ham",
+    "away": "Burnley",
+    "date": "2026-12-09",
+    "neutral": false,
+    "homeStarter": null,
+    "awayStarter": null,
+    "expected": {
+     "margin": 0.844085334777,
+     "total": 2.745089236583,
+     "pH": 0.571468445397,
+     "pD": 0.255439995483,
+     "pA": 0.173091559119
+    }
+   },
+   {
+    "home": "Aston Villa",
+    "away": "Crystal Palace",
+    "date": "2026-12-10",
+    "neutral": false,
+    "homeStarter": null,
+    "awayStarter": null,
+    "expected": {
+     "margin": 0.968655641238,
+     "total": 2.92649398862,
+     "pH": 0.607880583654,
+     "pD": 0.243288123257,
+     "pA": 0.148831293089
+    }
+   },
+   {
+    "home": "Brighton",
+    "away": "Hull",
+    "date": "2026-12-11",
+    "neutral": false,
+    "homeStarter": null,
+    "awayStarter": null,
+    "expected": {
+     "margin": 1.096640002408,
+     "total": 2.820470145854,
+     "pH": 0.630657484621,
+     "pD": 0.237629552866,
+     "pA": 0.131712962513
     }
    }
   ],
