@@ -2,9 +2,9 @@
  "rows": [
   {
    "sport": "nfl",
-   "games": 5454,
-   "brier": 0.211033,
-   "logloss": 0.609327,
+   "games": 5457,
+   "brier": 0.211006,
+   "logloss": 0.609272,
    "first": "2006",
    "last": "2026"
   },
