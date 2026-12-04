@@ -1,6 +1,6 @@
 {
  "sport": "epl",
- "generated_at": "2026-11-29",
+ "generated_at": "2026-12-02",
  "edge_threshold": 0.03,
  "train_seasons": "1995-2023",
  "train_games": 11020,
@@ -1052,151 +1052,151 @@
   {
    "home": "Arsenal",
    "away": "Coventry",
-   "date": "2026-12-02",
-   "neutral": false,
-   "homeStarter": null,
-   "awayStarter": null,
-   "expected": {
-    "margin": 1.853640549245,
-    "total": 2.93063746715,
-    "pH": 0.785119473282,
-    "pD": 0.159240775107,
-    "pA": 0.05563975161
-   }
-  },
-  {
-   "home": "Brentford",
-   "away": "Fulham",
-   "date": "2026-12-03",
-   "neutral": false,
-   "homeStarter": null,
-   "awayStarter": null,
-   "expected": {
-    "margin": 0.941431353703,
-    "total": 2.814618095594,
-    "pH": 0.611130588244,
-    "pD": 0.222346469306,
-    "pA": 0.16652294245
-   }
-  },
-  {
-   "home": "Chelsea",
-   "away": "Leeds",
-   "date": "2026-12-04",
-   "neutral": false,
-   "homeStarter": null,
-   "awayStarter": null,
-   "expected": {
-    "margin": 0.280155044635,
-    "total": 2.783423922147,
-    "pH": 0.428220918466,
-    "pD": 0.289751806193,
-    "pA": 0.28202727534
-   }
-  },
-  {
-   "home": "Everton",
-   "away": "Man United",
    "date": "2026-12-05",
    "neutral": false,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 0.32116161521,
-    "total": 2.778734284414,
-    "pH": 0.450988810591,
-    "pD": 0.267706636031,
-    "pA": 0.281304553377
+    "margin": 1.870033237891,
+    "total": 2.907745986661,
+    "pH": 0.789359780367,
+    "pD": 0.156037682279,
+    "pA": 0.054602537353
    }
   },
   {
-   "home": "Ipswich",
-   "away": "Sunderland",
+   "home": "Brentford",
+   "away": "Fulham",
    "date": "2026-12-06",
-   "neutral": true,
+   "neutral": false,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": -0.34085922678,
-    "total": 2.569788688692,
-    "pH": 0.274243536738,
-    "pD": 0.267045548011,
-    "pA": 0.458710915251
+    "margin": 0.926232866406,
+    "total": 2.723862757073,
+    "pH": 0.599701602272,
+    "pD": 0.227479801854,
+    "pA": 0.172818595874
    }
   },
   {
-   "home": "Man City",
-   "away": "Wolves",
+   "home": "Chelsea",
+   "away": "Leeds",
    "date": "2026-12-07",
    "neutral": false,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 1.901646136985,
-    "total": 2.920602310143,
-    "pH": 0.788231586064,
-    "pD": 0.155980910269,
-    "pA": 0.055787503667
+    "margin": 0.310301890522,
+    "total": 2.727859850005,
+    "pH": 0.434110502459,
+    "pD": 0.289480901367,
+    "pA": 0.276408596173
    }
   },
   {
-   "home": "Nott'm Forest",
-   "away": "Bournemouth",
+   "home": "Everton",
+   "away": "Man United",
    "date": "2026-12-08",
    "neutral": false,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": -0.010536773743,
-    "total": 2.806353212362,
-    "pH": 0.370332031196,
-    "pD": 0.258465635362,
-    "pA": 0.371202333441
+    "margin": 0.3475576181,
+    "total": 2.779245162105,
+    "pH": 0.458190329414,
+    "pD": 0.268061615646,
+    "pA": 0.27374805494
    }
   },
   {
-   "home": "West Ham",
-   "away": "Burnley",
+   "home": "Ipswich",
+   "away": "Sunderland",
    "date": "2026-12-09",
-   "neutral": false,
+   "neutral": true,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 0.844085334777,
-    "total": 2.745089236583,
-    "pH": 0.571468445397,
-    "pD": 0.255439995483,
-    "pA": 0.173091559119
+    "margin": -0.421054141091,
+    "total": 2.523349380326,
+    "pH": 0.254809999624,
+    "pD": 0.269855706821,
+    "pA": 0.475334293555
    }
   },
   {
-   "home": "Aston Villa",
-   "away": "Crystal Palace",
+   "home": "Man City",
+   "away": "Wolves",
    "date": "2026-12-10",
    "neutral": false,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 0.968655641238,
-    "total": 2.92649398862,
-    "pH": 0.607880583654,
-    "pD": 0.243288123257,
-    "pA": 0.148831293089
+    "margin": 1.934377182954,
+    "total": 2.913078142905,
+    "pH": 0.79600744306,
+    "pD": 0.150135369204,
+    "pA": 0.053857187736
    }
   },
   {
-   "home": "Brighton",
-   "away": "Hull",
+   "home": "Nott'm Forest",
+   "away": "Bournemouth",
    "date": "2026-12-11",
    "neutral": false,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 1.096640002408,
-    "total": 2.820470145854,
-    "pH": 0.630657484621,
-    "pD": 0.237629552866,
-    "pA": 0.131712962513
+    "margin": -0.015257185939,
+    "total": 2.711002298656,
+    "pH": 0.366559029039,
+    "pD": 0.260615844948,
+    "pA": 0.372825126013
+   }
+  },
+  {
+   "home": "West Ham",
+   "away": "Burnley",
+   "date": "2026-12-12",
+   "neutral": false,
+   "homeStarter": null,
+   "awayStarter": null,
+   "expected": {
+    "margin": 0.852187254174,
+    "total": 2.733722165009,
+    "pH": 0.572993159467,
+    "pD": 0.25563781534,
+    "pA": 0.171369025193
+   }
+  },
+  {
+   "home": "Aston Villa",
+   "away": "Crystal Palace",
+   "date": "2026-12-13",
+   "neutral": false,
+   "homeStarter": null,
+   "awayStarter": null,
+   "expected": {
+    "margin": 0.928898768828,
+    "total": 2.926892803468,
+    "pH": 0.593827637075,
+    "pD": 0.24802114315,
+    "pA": 0.158151219775
+   }
+  },
+  {
+   "home": "Brighton",
+   "away": "Hull",
+   "date": "2026-12-14",
+   "neutral": false,
+   "homeStarter": null,
+   "awayStarter": null,
+   "expected": {
+    "margin": 1.108377837081,
+    "total": 2.749300986635,
+    "pH": 0.634265998634,
+    "pD": 0.235125089026,
+    "pA": 0.13060891234
    }
   }
  ],

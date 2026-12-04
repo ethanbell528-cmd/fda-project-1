@@ -19267,3 +19267,5 @@ game_id,date,season,season_label,sport,game_type,team,opponent,home_away,score_f
 2026_12_WAS_ARI,2026-11-29,2026,2026,nfl,regular,ARI,WAS,H,17,27,L,-10,44,REG,6.0,41.5,252.0,,,0.2731,miss,over,0.0
 2026_12_CAR_TB,2026-11-30,2026,2026,nfl,regular,CAR,TB,A,38,20,W,18,58,REG,3.5,43.5,159.0,,,0.3708,cover,over,0.0
 2026_12_CAR_TB,2026-11-30,2026,2026,nfl,regular,TB,CAR,H,20,38,L,-18,58,REG,-3.5,43.5,-190.0,,,0.6292,miss,over,1.0
+2026_13_KC_LA,2026-12-03,2026,2026,nfl,regular,KC,LA,A,17,10,W,7,27,REG,1.5,43.5,100.0,,,0.4802,cover,under,0.0
+2026_13_KC_LA,2026-12-03,2026,2026,nfl,regular,LA,KC,H,10,17,L,-7,27,REG,-1.5,43.5,-118.0,,,0.5198,miss,under,1.0

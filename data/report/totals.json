@@ -2,14 +2,14 @@
  "rows": [
   {
    "sport": "nfl",
-   "over": 0.494781,
-   "games": 9485,
-   "push_rate": 0.015466,
-   "avg_line": 42.685406,
-   "avg_actual": 43.418103,
+   "over": 0.494729,
+   "games": 9486,
+   "push_rate": 0.015464,
+   "avg_line": 42.68549,
+   "avg_actual": 43.416399,
    "first": "1990",
    "last": "2026",
-   "mae": 10.629126
+   "mae": 10.629735
   },
   {
    "sport": "nba",
@@ -46,14 +46,14 @@
   },
   {
    "sport": "epl",
-   "over": 0.518234,
-   "games": 9104,
+   "over": 0.518161,
+   "games": 9113,
    "push_rate": 0.0,
    "avg_line": 2.5,
-   "avg_actual": 2.732535,
+   "avg_actual": 2.732031,
    "first": "2002-03",
    "last": "2026-27",
-   "mae": 1.346551
+   "mae": 1.345934
   }
  ]
 }
