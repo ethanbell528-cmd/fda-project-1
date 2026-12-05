@@ -158,7 +158,7 @@
    "sport": "nba",
    "stat": "points",
    "player": "LeBron James",
-   "career_total": 43733,
+   "career_total": 43761,
    "seasons": 24,
    "runner_up": "Kevin Durant",
    "runner_up_total": 33027,
@@ -309,8 +309,8 @@
     {
      "season": 2026,
      "label": "2026-27",
-     "val": 298,
-     "games": 17
+     "val": 326,
+     "games": 18
     }
    ]
   },
