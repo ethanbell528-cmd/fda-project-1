@@ -91023,3 +91023,7 @@ game_id,date,season,season_label,sport,game_type,team,opponent,home_away,score_f
 401909450,2026-12-04,2026,2026-27,nba,regular,ATL,PHI,H,107,98,W,9,205,REG,,,,,,,,,
 401909451,2026-12-04,2026,2026-27,nba,regular,SAS,DAL,A,129,122,W,7,251,REG,,,,,,,,,
 401909451,2026-12-04,2026,2026-27,nba,regular,DAL,SAS,H,122,129,L,-7,251,REG,,,,,,,,,
+401909452,2026-12-05,2026,2026-27,nba,regular,BOS,DET,A,117,103,W,14,220,REG,,,,,,,,,
+401909452,2026-12-05,2026,2026-27,nba,regular,DET,BOS,H,103,117,L,-14,220,REG,,,,,,,,,
+401909453,2026-12-05,2026,2026-27,nba,regular,MEM,POR,A,102,88,W,14,190,REG,,,,,,,,,
+401909453,2026-12-05,2026,2026-27,nba,regular,POR,MEM,H,88,102,L,-14,190,REG,,,,,,,,,
