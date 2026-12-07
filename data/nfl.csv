@@ -19279,6 +19279,8 @@ game_id,date,season,season_label,sport,game_type,team,opponent,home_away,score_f
 2026_13_DET_ATL,2026-12-06,2026,2026,nfl,regular,ATL,DET,H,12,20,L,-8,32,REG,6.5,54.5,258.0,,,0.2686,miss,under,0.0
 2026_13_GB_NO,2026-12-06,2026,2026,nfl,regular,GB,NO,A,33,20,W,13,53,REG,-6.5,44.5,-300.0,,,0.7207,cover,over,1.0
 2026_13_GB_NO,2026-12-06,2026,2026,nfl,regular,NO,GB,H,20,33,L,-13,53,REG,6.5,44.5,244.0,,,0.2793,miss,over,0.0
+2026_13_HOU_PIT,2026-12-06,2026,2026,nfl,regular,HOU,PIT,A,10,13,L,-3,23,REG,-2.5,36.5,-130.0,,,0.5427,miss,under,1.0
+2026_13_HOU_PIT,2026-12-06,2026,2026,nfl,regular,PIT,HOU,H,13,10,W,3,23,REG,2.5,36.5,110.0,,,0.4573,cover,under,0.0
 2026_13_JAX_CHI,2026-12-06,2026,2026,nfl,regular,JAX,CHI,A,9,27,L,-18,36,REG,3.0,42.5,145.0,,,0.3918,miss,under,0.0
 2026_13_JAX_CHI,2026-12-06,2026,2026,nfl,regular,CHI,JAX,H,27,9,W,18,36,REG,-3.0,42.5,-173.0,,,0.6082,cover,under,1.0
 2026_13_LAC_TB,2026-12-06,2026,2026,nfl,regular,LAC,TB,A,12,20,L,-8,32,REG,6.0,41.5,232.0,,,0.2894,miss,under,0.0

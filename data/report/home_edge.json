@@ -220,8 +220,8 @@
    {
     "season": 2026,
     "label": "2026",
-    "pct": 0.527473,
-    "games": 182
+    "pct": 0.530055,
+    "games": 183
    }
   ],
   "nba": [
@@ -1082,16 +1082,16 @@
  "overall": [
   {
    "sport": "nfl",
-   "home_win": 0.572373,
-   "games": 9534,
+   "home_win": 0.572417,
+   "games": 9535,
    "partial_excluded": [],
    "tie_early": 0.000824,
-   "tie_late": 0.00343,
+   "tie_late": 0.003429,
    "draw": null,
    "early_label": "1990 to 1999",
    "early": 0.601318,
    "late_label": "2017 to 2026",
-   "late": 0.544588,
+   "late": 0.544762,
    "covid_label": "2020",
    "covid": 0.501887,
    "max_season": "1998",
