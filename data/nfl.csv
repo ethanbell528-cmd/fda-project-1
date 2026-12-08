@@ -19293,3 +19293,5 @@ game_id,date,season,season_label,sport,game_type,team,opponent,home_away,score_f
 2026_13_SF_NYG,2026-12-06,2026,2026,nfl,regular,NYG,SF,H,23,33,L,-10,56,REG,7.0,47.5,284.0,,,0.2504,miss,over,0.0
 2026_13_WAS_TEN,2026-12-06,2026,2026,nfl,regular,WAS,TEN,A,20,27,L,-7,47,REG,-3.5,41.5,-207.0,,,0.648,miss,over,1.0
 2026_13_WAS_TEN,2026-12-06,2026,2026,nfl,regular,TEN,WAS,H,27,20,W,7,47,REG,3.5,41.5,173.0,,,0.352,cover,over,0.0
+2026_13_DAL_SEA,2026-12-07,2026,2026,nfl,regular,DAL,SEA,A,10,36,L,-26,46,REG,5.5,50.5,205.0,,,0.3149,miss,under,0.0
+2026_13_DAL_SEA,2026-12-07,2026,2026,nfl,regular,SEA,DAL,H,36,10,W,26,46,REG,-5.5,50.5,-249.0,,,0.6851,cover,under,1.0
