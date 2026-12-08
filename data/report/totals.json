@@ -46,14 +46,14 @@
   },
   {
    "sport": "epl",
-   "over": 0.518104,
-   "games": 9114,
+   "over": 0.518084,
+   "games": 9124,
    "push_rate": 0.0,
    "avg_line": 2.5,
-   "avg_actual": 2.731951,
+   "avg_actual": 2.731916,
    "first": "2002-03",
    "last": "2026-27",
-   "mae": 1.345842
+   "mae": 1.345791
   }
  ]
 }

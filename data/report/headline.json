@@ -1,7 +1,7 @@
 {
- "rows": 396988,
- "games": 198494,
- "games_with_market": 91369,
+ "rows": 397008,
+ "games": 198504,
+ "games_with_market": 91379,
  "sports": 5,
  "sport_list": [
   "NFL",
@@ -54,8 +54,8 @@
   },
   {
    "sport": "epl",
-   "rows": 25668,
-   "games": 12834,
+   "rows": 25688,
+   "games": 12844,
    "first": "1993-94",
    "last": "2026-27",
    "seasons": 34,

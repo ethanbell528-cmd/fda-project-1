@@ -25667,3 +25667,23 @@ epl_2026_newcastle_man-united,2026-12-02,2026,2026-27,epl,regular,Man United,New
 epl_2026_newcastle_man-united,2026-12-02,2026,2026-27,epl,regular,Newcastle,Man United,H,2,1,W,1,3,,0.0,2.5,,2.34,3.71,0.403,cover,over,1.0
 epl_2026_tottenham_fulham,2026-12-03,2026,2026-27,epl,regular,Fulham,Tottenham,A,1,1,D,0,2,,0.5,2.5,,4.15,3.48,0.2273,cover,under,0.0
 epl_2026_tottenham_fulham,2026-12-03,2026,2026-27,epl,regular,Tottenham,Fulham,H,1,1,D,0,2,,-0.5,2.5,,1.88,3.48,0.5017,miss,under,1.0
+epl_2026_aston-villa_crystal-palace,2026-12-05,2026,2026-27,epl,regular,Crystal Palace,Aston Villa,A,3,3,D,0,6,,1.0,2.5,,5.33,4.33,0.1778,cover,over,0.0
+epl_2026_aston-villa_crystal-palace,2026-12-05,2026,2026-27,epl,regular,Aston Villa,Crystal Palace,H,3,3,D,0,6,,-1.0,2.5,,1.57,4.33,0.6034,miss,over,1.0
+epl_2026_bournemouth_hull,2026-12-05,2026,2026-27,epl,regular,Hull,Bournemouth,A,2,0,W,2,2,,1.5,2.5,,8.56,4.97,0.1098,cover,under,0.0
+epl_2026_bournemouth_hull,2026-12-05,2026,2026-27,epl,regular,Bournemouth,Hull,H,0,2,L,-2,2,,-1.5,2.5,,1.34,4.97,0.7012,miss,under,1.0
+epl_2026_brentford_man-city,2026-12-05,2026,2026-27,epl,regular,Man City,Brentford,A,1,1,D,0,2,,-0.5,2.5,,1.98,3.87,0.4756,miss,under,1.0
+epl_2026_brentford_man-city,2026-12-05,2026,2026-27,epl,regular,Brentford,Man City,H,1,1,D,0,2,,0.5,2.5,,3.35,3.87,0.2811,cover,under,0.0
+epl_2026_chelsea_liverpool,2026-12-05,2026,2026-27,epl,regular,Liverpool,Chelsea,A,0,3,L,-3,3,,-0.5,2.5,,2.01,3.8,0.4693,miss,over,1.0
+epl_2026_chelsea_liverpool,2026-12-05,2026,2026-27,epl,regular,Chelsea,Liverpool,H,3,0,W,3,3,,0.5,2.5,,3.34,3.8,0.2824,cover,over,0.0
+epl_2026_leeds_ipswich,2026-12-05,2026,2026-27,epl,regular,Ipswich,Leeds,A,1,2,L,-1,3,,1.25,2.5,,7.15,4.62,0.1319,cover,over,0.0
+epl_2026_leeds_ipswich,2026-12-05,2026,2026-27,epl,regular,Leeds,Ipswich,H,2,1,W,1,3,,-1.25,2.5,,1.42,4.62,0.664,miss,over,1.0
+epl_2026_man-united_coventry,2026-12-05,2026,2026-27,epl,regular,Coventry,Man United,A,1,3,L,-2,4,,1.0,2.5,,5.05,4.2,0.1866,miss,over,0.0
+epl_2026_man-united_coventry,2026-12-05,2026,2026-27,epl,regular,Man United,Coventry,H,3,1,W,2,4,,-1.0,2.5,,1.6,4.2,0.589,cover,over,1.0
+epl_2026_nott-m-forest_brighton,2026-12-05,2026,2026-27,epl,regular,Brighton,Nott'm Forest,A,0,0,D,0,0,,-0.25,2.5,,2.34,3.27,0.4032,miss,under,1.0
+epl_2026_nott-m-forest_brighton,2026-12-05,2026,2026-27,epl,regular,Nott'm Forest,Brighton,H,0,0,D,0,0,,0.25,2.5,,3.06,3.27,0.3083,cover,under,0.0
+epl_2026_everton_fulham,2026-12-06,2026,2026-27,epl,regular,Fulham,Everton,A,2,2,D,0,4,,0.25,2.5,,3.26,3.22,0.2878,cover,over,0.0
+epl_2026_everton_fulham,2026-12-06,2026,2026-27,epl,regular,Everton,Fulham,H,2,2,D,0,4,,-0.25,2.5,,2.23,3.22,0.4208,miss,over,1.0
+epl_2026_newcastle_sunderland,2026-12-06,2026,2026-27,epl,regular,Sunderland,Newcastle,A,1,0,W,1,1,,0.75,2.5,,4.87,3.64,0.1934,cover,under,0.0
+epl_2026_newcastle_sunderland,2026-12-06,2026,2026-27,epl,regular,Newcastle,Sunderland,H,0,1,L,-1,1,,-0.75,2.5,,1.72,3.64,0.5477,miss,under,1.0
+epl_2026_tottenham_arsenal,2026-12-06,2026,2026-27,epl,regular,Arsenal,Tottenham,A,1,1,D,0,2,,-0.5,2.5,,1.94,3.54,0.4867,miss,under,1.0
+epl_2026_tottenham_arsenal,2026-12-06,2026,2026-27,epl,regular,Tottenham,Arsenal,H,1,1,D,0,2,,0.5,2.5,,3.83,3.54,0.2465,cover,under,0.0
