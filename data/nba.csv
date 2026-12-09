@@ -91049,3 +91049,7 @@ game_id,date,season,season_label,sport,game_type,team,opponent,home_away,score_f
 401937105,2026-12-07,2026,2026-27,nba,regular,CHI,BKN,H,91,118,L,-27,209,REG,,,,,,,,,
 401937106,2026-12-07,2026,2026-27,nba,regular,GSW,NOP,A,120,119,W,1,239,REG,,,,,,,,,
 401937106,2026-12-07,2026,2026-27,nba,regular,NOP,GSW,H,119,120,L,-1,239,REG,,,,,,,,,
+401937079,2026-12-08,2026,2026-27,nba,regular,BOS,ATL,A,111,97,W,14,208,REG,,,,,,,,,
+401937079,2026-12-08,2026,2026-27,nba,regular,ATL,BOS,H,97,111,L,-14,208,REG,,,,,,,,,
+401937080,2026-12-08,2026,2026-27,nba,regular,SAS,MEM,A,109,91,W,18,200,REG,,,,,,,,,
+401937080,2026-12-08,2026,2026-27,nba,regular,MEM,SAS,H,91,109,L,-18,200,REG,,,,,,,,,
