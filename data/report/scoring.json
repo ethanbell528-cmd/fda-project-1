@@ -256,9 +256,9 @@
    {
     "season": 2026,
     "label": "2026",
-    "avg": 46.041451,
-    "index": 113.602057,
-    "games": 193
+    "avg": 45.902062,
+    "index": 113.258131,
+    "games": 194
    }
   ],
   "nba": [
@@ -1265,8 +1265,8 @@
    "base_label": "1990 to 1999",
    "base_avg": 40.528712,
    "latest_label": "2026",
-   "latest_avg": 46.041451,
-   "latest_index": 113.602057,
+   "latest_avg": 45.902062,
+   "latest_index": 113.258131,
    "low_label": "1992",
    "low_avg": 37.731915,
    "high_label": "2020",
