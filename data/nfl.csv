@@ -19299,6 +19299,8 @@ game_id,date,season,season_label,sport,game_type,team,opponent,home_away,score_f
 2026_14_MIN_NE,2026-12-10,2026,2026,nfl,regular,NE,MIN,H,9,10,L,-1,19,REG,4.5,39.5,195.0,,,0.3258,cover,under,0.0
 2026_14_ATL_CLE,2026-12-13,2026,2026,nfl,regular,ATL,CLE,A,13,27,L,-14,40,REG,3.5,37.5,158.0,,,0.3726,miss,over,0.0
 2026_14_ATL_CLE,2026-12-13,2026,2026,nfl,regular,CLE,ATL,H,27,13,W,14,40,REG,-3.5,37.5,-188.0,,,0.6274,cover,over,1.0
+2026_14_BUF_GB,2026-12-13,2026,2026,nfl,regular,BUF,GB,A,40,37,W,3,77,REG,-2.5,51.5,-151.0,,,0.5783,cover,over,1.0
+2026_14_BUF_GB,2026-12-13,2026,2026,nfl,regular,GB,BUF,H,37,40,L,-3,77,REG,2.5,51.5,128.0,,,0.4217,miss,over,0.0
 2026_14_CHI_MIA,2026-12-13,2026,2026,nfl,regular,CHI,MIA,A,29,23,W,6,52,REG,-16.5,39.5,-1580.0,,,0.9039,miss,over,1.0
 2026_14_CHI_MIA,2026-12-13,2026,2026,nfl,regular,MIA,CHI,H,23,29,L,-6,52,REG,16.5,39.5,900.0,,,0.0961,cover,over,0.0
 2026_14_DEN_NYJ,2026-12-13,2026,2026,nfl,regular,DEN,NYJ,A,24,22,W,2,46,REG,-3.0,43.5,-185.0,,,0.6234,miss,over,1.0

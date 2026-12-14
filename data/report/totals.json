@@ -2,14 +2,14 @@
  "rows": [
   {
    "sport": "nfl",
-   "over": 0.495059,
-   "games": 9512,
-   "push_rate": 0.015423,
-   "avg_line": 42.687682,
-   "avg_actual": 43.425318,
+   "over": 0.495112,
+   "games": 9513,
+   "push_rate": 0.015421,
+   "avg_line": 42.688594,
+   "avg_actual": 43.428793,
    "first": "1990",
    "last": "2026",
-   "mae": 10.63156
+   "mae": 10.633099
   },
   {
    "sport": "nba",

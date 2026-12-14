@@ -610,63 +610,63 @@
   "by_role": {
    "QB": {
     "pass_yds": {
-     "n": 419,
-     "mae_formula": 69.1254,
-     "mae_season_to_date_avg": 72.9706
+     "n": 421,
+     "mae_formula": 68.8764,
+     "mae_season_to_date_avg": 72.6736
     },
     "pass_td": {
-     "n": 419,
-     "mae_formula": 0.9345,
-     "mae_season_to_date_avg": 1.0117
+     "n": 421,
+     "mae_formula": 0.9391,
+     "mae_season_to_date_avg": 1.0156
     },
     "int": {
-     "n": 419,
-     "mae_formula": 0.6532,
-     "mae_season_to_date_avg": 0.6373
+     "n": 421,
+     "mae_formula": 0.6521,
+     "mae_season_to_date_avg": 0.6363
     },
     "rush_yds": {
-     "n": 419,
-     "mae_formula": 12.1366,
-     "mae_season_to_date_avg": 12.3883
+     "n": 421,
+     "mae_formula": 12.1305,
+     "mae_season_to_date_avg": 12.372
     }
    },
    "RB": {
     "rush_yds": {
-     "n": 1027,
-     "mae_formula": 20.7546,
-     "mae_season_to_date_avg": 20.3889
+     "n": 1032,
+     "mae_formula": 20.6974,
+     "mae_season_to_date_avg": 20.3379
     },
     "rush_td": {
-     "n": 1027,
-     "mae_formula": 0.3407,
-     "mae_season_to_date_avg": 0.34
+     "n": 1032,
+     "mae_formula": 0.3396,
+     "mae_season_to_date_avg": 0.3391
     },
     "rec": {
-     "n": 1027,
-     "mae_formula": 1.0929,
-     "mae_season_to_date_avg": 1.1426
+     "n": 1032,
+     "mae_formula": 1.0933,
+     "mae_season_to_date_avg": 1.1429
     },
     "rec_yds": {
-     "n": 1027,
-     "mae_formula": 10.3284,
-     "mae_season_to_date_avg": 10.7087
+     "n": 1032,
+     "mae_formula": 10.3176,
+     "mae_season_to_date_avg": 10.7047
     }
    },
    "WR/TE": {
     "rec": {
-     "n": 2556,
-     "mae_formula": 1.3213,
-     "mae_season_to_date_avg": 1.3705
+     "n": 2572,
+     "mae_formula": 1.3207,
+     "mae_season_to_date_avg": 1.3694
     },
     "rec_yds": {
-     "n": 2556,
-     "mae_formula": 19.1365,
-     "mae_season_to_date_avg": 19.9966
+     "n": 2572,
+     "mae_formula": 19.1076,
+     "mae_season_to_date_avg": 19.9644
     },
     "rec_td": {
-     "n": 2556,
-     "mae_formula": 0.2953,
-     "mae_season_to_date_avg": 0.2966
+     "n": 2572,
+     "mae_formula": 0.2957,
+     "mae_season_to_date_avg": 0.2968
     }
    }
   }
@@ -1082,9 +1082,9 @@
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": -3.841260731611,
-    "total": 43.352594460459,
-    "pH": 0.372596152008
+    "margin": -3.842205962961,
+    "total": 43.353764522831,
+    "pH": 0.372560786162
    }
   },
   {
@@ -1095,9 +1095,9 @@
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 6.668232834873,
-    "total": 47.626213399328,
-    "pH": 0.689494072118
+    "margin": 6.079199020435,
+    "total": 49.22071088416,
+    "pH": 0.673105832442
    }
   },
   {
@@ -1108,9 +1108,9 @@
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 10.466157439564,
-    "total": 46.202559346136,
-    "pH": 0.79349524721
+    "margin": 10.465212208214,
+    "total": 46.203729408509,
+    "pH": 0.793470455838
    }
   },
   {
@@ -1121,9 +1121,9 @@
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 3.111985837909,
-    "total": 44.633051685636,
-    "pH": 0.598300063554
+    "margin": 3.111040606559,
+    "total": 44.634221748009,
+    "pH": 0.598263702694
    }
   },
   {
@@ -1134,9 +1134,9 @@
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 9.273073933278,
-    "total": 44.949676976834,
-    "pH": 0.731057112384
+    "margin": 9.272128701928,
+    "total": 44.950847039206,
+    "pH": 0.731027366051
    }
   },
   {
@@ -1147,9 +1147,9 @@
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 11.924816888159,
-    "total": 43.636881911961,
-    "pH": 0.828993026487
+    "margin": 11.923871656809,
+    "total": 43.638051974333,
+    "pH": 0.828971578171
    }
   },
   {
@@ -1160,9 +1160,9 @@
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 1.69914178052,
-    "total": 46.780906882312,
-    "pH": 0.555981280832
+    "margin": 1.69819654917,
+    "total": 46.782076944684,
+    "pH": 0.555943932431
    }
   },
   {
@@ -1173,9 +1173,9 @@
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": -3.605936003038,
-    "total": 48.993040094087,
-    "pH": 0.370094078101
+    "margin": -3.606881234388,
+    "total": 48.99421015646,
+    "pH": 0.370058809667
    }
   },
   {
@@ -1186,9 +1186,9 @@
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": -1.255000705476,
-    "total": 43.543655987589,
-    "pH": 0.458138715946
+    "margin": -1.255945936826,
+    "total": 43.544826049962,
+    "pH": 0.458101159088
    }
   },
   {
@@ -1199,9 +1199,9 @@
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 11.330838656785,
-    "total": 43.868990014808,
-    "pH": 0.817911400587
+    "margin": 11.329893425435,
+    "total": 43.87016007718,
+    "pH": 0.817888867703
    }
   }
  ],
