@@ -91131,3 +91131,7 @@ game_id,date,season,season_label,sport,game_type,team,opponent,home_away,score_f
 401910113,2026-12-14,2026,2026-27,nba,regular,UTA,MIN,H,115,119,L,-4,234,REG,,,,,,,,,
 401910114,2026-12-14,2026,2026-27,nba,regular,NOP,LAL,A,103,111,L,-8,214,REG,,,,,,,,,
 401910114,2026-12-14,2026,2026-27,nba,regular,LAL,NOP,H,111,103,W,8,214,REG,,,,,,,,,
+401910115,2026-12-15,2026,2026-27,nba,regular,SAS,CLE,A,117,113,W,4,230,REG,,,,,,,,,
+401910115,2026-12-15,2026,2026-27,nba,regular,CLE,SAS,H,113,117,L,-4,230,REG,,,,,,,,,
+401910116,2026-12-15,2026,2026-27,nba,regular,DEN,POR,A,120,111,W,9,231,REG,,,,,,,,,
+401910116,2026-12-15,2026,2026-27,nba,regular,POR,DEN,H,111,120,L,-9,231,REG,,,,,,,,,
