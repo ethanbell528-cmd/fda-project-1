@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated_at": "2026-12-14",
+ "generated_at": "2026-12-17",
  "edge_threshold": 0.03,
  "train_seasons": "1992-2023",
  "train_games": 8415,
@@ -610,63 +610,63 @@
   "by_role": {
    "QB": {
     "pass_yds": {
-     "n": 423,
-     "mae_formula": 69.0985,
-     "mae_season_to_date_avg": 72.8485
+     "n": 426,
+     "mae_formula": 69.1882,
+     "mae_season_to_date_avg": 72.8529
     },
     "pass_td": {
-     "n": 423,
-     "mae_formula": 0.9375,
-     "mae_season_to_date_avg": 1.0137
+     "n": 426,
+     "mae_formula": 0.9363,
+     "mae_season_to_date_avg": 1.0116
     },
     "int": {
-     "n": 423,
-     "mae_formula": 0.651,
-     "mae_season_to_date_avg": 0.6355
+     "n": 426,
+     "mae_formula": 0.6504,
+     "mae_season_to_date_avg": 0.6358
     },
     "rush_yds": {
-     "n": 423,
-     "mae_formula": 12.1163,
-     "mae_season_to_date_avg": 12.3489
+     "n": 426,
+     "mae_formula": 12.1058,
+     "mae_season_to_date_avg": 12.3378
     }
    },
    "RB": {
     "rush_yds": {
-     "n": 1039,
-     "mae_formula": 20.6595,
-     "mae_season_to_date_avg": 20.302
+     "n": 1044,
+     "mae_formula": 20.6225,
+     "mae_season_to_date_avg": 20.2674
     },
     "rush_td": {
-     "n": 1039,
-     "mae_formula": 0.3389,
-     "mae_season_to_date_avg": 0.3383
+     "n": 1044,
+     "mae_formula": 0.339,
+     "mae_season_to_date_avg": 0.3386
     },
     "rec": {
-     "n": 1039,
-     "mae_formula": 1.091,
-     "mae_season_to_date_avg": 1.1398
+     "n": 1044,
+     "mae_formula": 1.0921,
+     "mae_season_to_date_avg": 1.141
     },
     "rec_yds": {
-     "n": 1039,
-     "mae_formula": 10.2947,
-     "mae_season_to_date_avg": 10.6811
+     "n": 1044,
+     "mae_formula": 10.3345,
+     "mae_season_to_date_avg": 10.7218
     }
    },
    "WR/TE": {
     "rec": {
-     "n": 2584,
-     "mae_formula": 1.3218,
-     "mae_season_to_date_avg": 1.3701
+     "n": 2597,
+     "mae_formula": 1.3241,
+     "mae_season_to_date_avg": 1.372
     },
     "rec_yds": {
-     "n": 2584,
-     "mae_formula": 19.1118,
-     "mae_season_to_date_avg": 19.9661
+     "n": 2597,
+     "mae_formula": 19.1452,
+     "mae_season_to_date_avg": 19.9911
     },
     "rec_td": {
-     "n": 2584,
-     "mae_formula": 0.2955,
-     "mae_season_to_date_avg": 0.2967
+     "n": 2597,
+     "mae_formula": 0.2957,
+     "mae_season_to_date_avg": 0.2968
     }
    }
   }
@@ -1077,131 +1077,131 @@
   {
    "home": "ARI",
    "away": "CLE",
-   "date": "2026-12-17",
-   "neutral": false,
-   "homeStarter": null,
-   "awayStarter": null,
-   "expected": {
-    "margin": -3.950821513739,
-    "total": 43.255260557171,
-    "pH": 0.369768018066
-   }
-  },
-  {
-   "home": "BUF",
-   "away": "DET",
-   "date": "2026-12-18",
-   "neutral": false,
-   "homeStarter": null,
-   "awayStarter": null,
-   "expected": {
-    "margin": 5.970583469657,
-    "total": 49.1222069185,
-    "pH": 0.670467565012
-   }
-  },
-  {
-   "home": "CIN",
-   "away": "IND",
-   "date": "2026-12-19",
-   "neutral": false,
-   "homeStarter": null,
-   "awayStarter": null,
-   "expected": {
-    "margin": 10.356596657436,
-    "total": 46.105225442849,
-    "pH": 0.791502712435
-   }
-  },
-  {
-   "home": "DEN",
-   "away": "LA",
    "date": "2026-12-20",
    "neutral": false,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 3.002425055781,
-    "total": 44.535717782349,
-    "pH": 0.595384498497
+    "margin": -4.281867569494,
+    "total": 42.966184784323,
+    "pH": 0.361250435984
    }
   },
   {
-   "home": "HOU",
-   "away": "MIA",
+   "home": "BUF",
+   "away": "DET",
    "date": "2026-12-21",
-   "neutral": true,
+   "neutral": false,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 9.16351315115,
-    "total": 44.852343073546,
-    "pH": 0.728668128126
+    "margin": 5.639537413902,
+    "total": 48.833131145652,
+    "pH": 0.662302454979
    }
   },
   {
-   "home": "KC",
-   "away": "NO",
+   "home": "CIN",
+   "away": "IND",
    "date": "2026-12-22",
    "neutral": false,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 11.815256106031,
-    "total": 43.539548008673,
-    "pH": 0.827268444957
+    "margin": 10.025550601681,
+    "total": 45.81614967,
+    "pH": 0.785376587222
    }
   },
   {
-   "home": "LV",
-   "away": "PHI",
+   "home": "DEN",
+   "away": "LA",
    "date": "2026-12-23",
    "neutral": false,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 1.589580998392,
-    "total": 46.683572979024,
-    "pH": 0.552988048173
+    "margin": 2.671379000026,
+    "total": 44.2466420095,
+    "pH": 0.586506343146
    }
   },
   {
-   "home": "NE",
-   "away": "SF",
+   "home": "HOU",
+   "away": "MIA",
    "date": "2026-12-24",
-   "neutral": false,
+   "neutral": true,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": -3.715496785166,
-    "total": 48.8957061908,
-    "pH": 0.367273818334
+    "margin": 8.832467095395,
+    "total": 44.563267300698,
+    "pH": 0.721345755914
    }
   },
   {
-   "home": "NYJ",
-   "away": "WAS",
+   "home": "KC",
+   "away": "NO",
    "date": "2026-12-25",
    "neutral": false,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": -1.364561487604,
-    "total": 43.446322084302,
-    "pH": 0.455132298873
+    "margin": 11.484210050276,
+    "total": 43.250472235825,
+    "pH": 0.821956810368
    }
   },
   {
-   "home": "SEA",
-   "away": "BAL",
+   "home": "LV",
+   "away": "PHI",
    "date": "2026-12-26",
    "neutral": false,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 11.221277874657,
-    "total": 43.77165611152,
-    "pH": 0.816099854005
+    "margin": 1.258534942637,
+    "total": 46.394497206176,
+    "pH": 0.543892276784
+   }
+  },
+  {
+   "home": "NE",
+   "away": "SF",
+   "date": "2026-12-27",
+   "neutral": false,
+   "homeStarter": null,
+   "awayStarter": null,
+   "expected": {
+    "margin": -3.850232809089,
+    "total": 49.420719453145,
+    "pH": 0.362220062311
+   }
+  },
+  {
+   "home": "NYJ",
+   "away": "WAS",
+   "date": "2026-12-28",
+   "neutral": false,
+   "homeStarter": null,
+   "awayStarter": null,
+   "expected": {
+    "margin": -1.586046761231,
+    "total": 43.254580214741,
+    "pH": 0.449035880825
+   }
+  },
+  {
+   "home": "SEA",
+   "away": "BAL",
+   "date": "2026-12-29",
+   "neutral": false,
+   "homeStarter": null,
+   "awayStarter": null,
+   "expected": {
+    "margin": 11.109353383158,
+    "total": 43.677248145247,
+    "pH": 0.814217156092
    }
   }
  ],
