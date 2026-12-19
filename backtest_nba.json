@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated_at": "2026-12-17",
+ "generated_at": "2026-12-18",
  "edge_threshold": 0.03,
  "train_seasons": "1992-2023",
  "train_games": 40187,
@@ -1146,135 +1146,135 @@
   {
    "home": "ATL",
    "away": "DEN",
-   "date": "2026-12-20",
-   "neutral": false,
-   "homeStarter": null,
-   "awayStarter": null,
-   "expected": {
-    "margin": 3.532540247551,
-    "total": 224.199560733987,
-    "pH": 0.624676796184
-   }
-  },
-  {
-   "home": "CHA",
-   "away": "HOU",
    "date": "2026-12-21",
    "neutral": false,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": -3.139807039184,
-    "total": 218.428846755317,
-    "pH": 0.363399830588
+    "margin": 3.570851607986,
+    "total": 224.377477298624,
+    "pH": 0.628836102544
    }
   },
   {
-   "home": "DAL",
-   "away": "LAL",
+   "home": "CHA",
+   "away": "HOU",
    "date": "2026-12-22",
    "neutral": false,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": -1.376260880325,
-    "total": 222.097719485322,
-    "pH": 0.430990452034
+    "margin": -3.706981777261,
+    "total": 219.221282658114,
+    "pH": 0.344733082723
    }
   },
   {
-   "home": "GSW",
-   "away": "MIL",
+   "home": "DAL",
+   "away": "LAL",
    "date": "2026-12-23",
    "neutral": false,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 7.109251139891,
-    "total": 229.637079140534,
-    "pH": 0.747307525655
+    "margin": -2.362815709901,
+    "total": 224.126529904837,
+    "pH": 0.395339136342
+   }
+  },
+  {
+   "home": "GSW",
+   "away": "MIL",
+   "date": "2026-12-24",
+   "neutral": false,
+   "homeStarter": null,
+   "awayStarter": null,
+   "expected": {
+    "margin": 7.767621728472,
+    "total": 234.1926526106,
+    "pH": 0.761463837436
    }
   },
   {
    "home": "LAC",
    "away": "NYK",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "neutral": true,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": -6.44159046438,
-    "total": 217.368870476017,
-    "pH": 0.247844908554
+    "margin": -6.309101561689,
+    "total": 217.014770249576,
+    "pH": 0.253149706924
    }
   },
   {
    "home": "MIA",
    "away": "PHI",
-   "date": "2026-12-25",
-   "neutral": false,
-   "homeStarter": null,
-   "awayStarter": null,
-   "expected": {
-    "margin": 4.531135472941,
-    "total": 219.579344585212,
-    "pH": 0.658994293491
-   }
-  },
-  {
-   "home": "NOP",
-   "away": "SAC",
    "date": "2026-12-26",
    "neutral": false,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 6.610712164588,
-    "total": 223.989543548874,
-    "pH": 0.722464331068
+    "margin": 4.51322245261,
+    "total": 220.040333280386,
+    "pH": 0.660126798896
    }
   },
   {
-   "home": "ORL",
-   "away": "UTA",
+   "home": "NOP",
+   "away": "SAC",
    "date": "2026-12-27",
    "neutral": false,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 9.648312375607,
-    "total": 222.172342125747,
-    "pH": 0.812801349581
+    "margin": 4.324847093385,
+    "total": 225.863864080426,
+    "pH": 0.647803594176
    }
   },
   {
-   "home": "POR",
-   "away": "BKN",
+   "home": "ORL",
+   "away": "UTA",
    "date": "2026-12-28",
    "neutral": false,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 7.236147079981,
-    "total": 220.311998925991,
-    "pH": 0.753545102208
+    "margin": 10.058455939522,
+    "total": 225.279499300738,
+    "pH": 0.822552047742
    }
   },
   {
-   "home": "TOR",
-   "away": "CHI",
+   "home": "POR",
+   "away": "BKN",
    "date": "2026-12-29",
    "neutral": false,
    "homeStarter": null,
    "awayStarter": null,
    "expected": {
-    "margin": 3.879977634647,
-    "total": 223.436678634968,
-    "pH": 0.628078150862
+    "margin": 7.077949187695,
+    "total": 220.194448268541,
+    "pH": 0.752051704807
+   }
+  },
+  {
+   "home": "TOR",
+   "away": "CHI",
+   "date": "2026-12-30",
+   "neutral": false,
+   "homeStarter": null,
+   "awayStarter": null,
+   "expected": {
+    "margin": 3.025544451781,
+    "total": 222.764699524525,
+    "pH": 0.598686503839
    }
   }
  ],
- "json_vs_sklearn_max_abs_diff_pH": 4.2422115131834914e-07,
+ "json_vs_sklearn_max_abs_diff_pH": 4.2422115098528224e-07,
  "notes": [
   "Holdout seasons were never used to choose Elo constants, features or coefficients.",
   "Elo constants were chosen on seasons 1992-2019 (mean squared error of Elo expected score).",
