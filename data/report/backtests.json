@@ -1218,7 +1218,7 @@
  },
  "nba": {
   "sport": "nba",
-  "generated_at": "2026-12-18",
+  "generated_at": "2026-12-19",
   "edge_threshold": 0.03,
   "train_seasons": "1992-2023",
   "train_games": 40187,
@@ -2364,131 +2364,131 @@
    {
     "home": "ATL",
     "away": "DEN",
-    "date": "2026-12-21",
-    "neutral": false,
-    "homeStarter": null,
-    "awayStarter": null,
-    "expected": {
-     "margin": 3.570851607986,
-     "total": 224.377477298624,
-     "pH": 0.628836102544
-    }
-   },
-   {
-    "home": "CHA",
-    "away": "HOU",
     "date": "2026-12-22",
     "neutral": false,
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": -3.706981777261,
-     "total": 219.221282658114,
-     "pH": 0.344733082723
+     "margin": 4.088684671197,
+     "total": 223.431254747546,
+     "pH": 0.647715082224
     }
    },
    {
-    "home": "DAL",
-    "away": "LAL",
+    "home": "CHA",
+    "away": "HOU",
     "date": "2026-12-23",
     "neutral": false,
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": -2.362815709901,
-     "total": 224.126529904837,
-     "pH": 0.395339136342
+     "margin": -4.560225185863,
+     "total": 220.072515321368,
+     "pH": 0.317811486155
     }
    },
    {
-    "home": "GSW",
-    "away": "MIL",
+    "home": "DAL",
+    "away": "LAL",
     "date": "2026-12-24",
     "neutral": false,
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 7.767621728472,
-     "total": 234.1926526106,
-     "pH": 0.761463837436
+     "margin": -1.723770806304,
+     "total": 225.289926395677,
+     "pH": 0.413673461866
+    }
+   },
+   {
+    "home": "GSW",
+    "away": "MIL",
+    "date": "2026-12-25",
+    "neutral": false,
+    "homeStarter": null,
+    "awayStarter": null,
+    "expected": {
+     "margin": 7.76808578557,
+     "total": 234.193752489833,
+     "pH": 0.761477532115
     }
    },
    {
     "home": "LAC",
     "away": "NYK",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "neutral": true,
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": -6.309101561689,
-     "total": 217.014770249576,
-     "pH": 0.253149706924
+     "margin": -6.308637504591,
+     "total": 217.015870128809,
+     "pH": 0.253163962211
     }
    },
    {
     "home": "MIA",
     "away": "PHI",
-    "date": "2026-12-26",
-    "neutral": false,
-    "homeStarter": null,
-    "awayStarter": null,
-    "expected": {
-     "margin": 4.51322245261,
-     "total": 220.040333280386,
-     "pH": 0.660126798896
-    }
-   },
-   {
-    "home": "NOP",
-    "away": "SAC",
     "date": "2026-12-27",
     "neutral": false,
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 4.324847093385,
-     "total": 225.863864080426,
-     "pH": 0.647803594176
+     "margin": 4.513686509708,
+     "total": 220.041433159619,
+     "pH": 0.660143714829
     }
    },
    {
-    "home": "ORL",
-    "away": "UTA",
+    "home": "NOP",
+    "away": "SAC",
     "date": "2026-12-28",
     "neutral": false,
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 10.058455939522,
-     "total": 225.279499300738,
-     "pH": 0.822552047742
+     "margin": 4.325311150483,
+     "total": 225.86496395966,
+     "pH": 0.647820796231
     }
    },
    {
-    "home": "POR",
-    "away": "BKN",
+    "home": "ORL",
+    "away": "UTA",
     "date": "2026-12-29",
     "neutral": false,
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 7.077949187695,
-     "total": 220.194448268541,
-     "pH": 0.752051704807
+     "margin": 9.92582407766,
+     "total": 225.239834341412,
+     "pH": 0.818094726267
     }
    },
    {
-    "home": "TOR",
-    "away": "CHI",
+    "home": "POR",
+    "away": "BKN",
     "date": "2026-12-30",
     "neutral": false,
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 3.025544451781,
-     "total": 222.764699524525,
-     "pH": 0.598686503839
+     "margin": 7.806666108295,
+     "total": 220.208626798768,
+     "pH": 0.771858492467
+    }
+   },
+   {
+    "home": "TOR",
+    "away": "CHI",
+    "date": "2026-12-31",
+    "neutral": false,
+    "homeStarter": null,
+    "awayStarter": null,
+    "expected": {
+     "margin": 3.242855973431,
+     "total": 224.070998363775,
+     "pH": 0.608347797813
     }
    }
   ],
