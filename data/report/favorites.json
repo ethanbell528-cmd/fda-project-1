@@ -2,13 +2,13 @@
  "rows": [
   {
    "sport": "nfl",
-   "fav_rows": 9608,
-   "fav_win": 0.66632,
+   "fav_rows": 9609,
+   "fav_win": 0.666354,
    "fav_draw": null,
-   "fav_cover": 0.488283,
-   "fav_cover_n": 9345,
-   "dog_cover": 0.511717,
-   "push_rate": 0.027373,
+   "fav_cover": 0.488337,
+   "fav_cover_n": 9346,
+   "dog_cover": 0.511663,
+   "push_rate": 0.02737,
    "first": "1990",
    "last": "2026",
    "line_name": "point spread"
