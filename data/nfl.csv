@@ -19339,6 +19339,10 @@ game_id,date,season,season_label,sport,game_type,team,opponent,home_away,score_f
 2026_15_CIN_CAR,2026-12-20,2026,2026,nfl,regular,CAR,CIN,H,45,20,W,25,65,REG,3.5,56.5,164.0,,,0.3639,cover,over,0.0
 2026_15_CLE_NYG,2026-12-20,2026,2026,nfl,regular,CLE,NYG,A,13,21,L,-8,34,REG,2.5,40.5,116.0,,,0.4447,miss,under,0.0
 2026_15_CLE_NYG,2026-12-20,2026,2026,nfl,regular,NYG,CLE,H,21,13,W,8,34,REG,-2.5,40.5,-137.0,,,0.5553,cover,under,1.0
+2026_15_DAL_LA,2026-12-20,2026,2026,nfl,regular,DAL,LA,A,23,30,L,-7,53,REG,4.5,51.5,184.0,,,0.3381,miss,over,0.0
+2026_15_DAL_LA,2026-12-20,2026,2026,nfl,regular,LA,DAL,H,30,23,W,7,53,REG,-4.5,51.5,-222.0,,,0.6619,cover,over,1.0
+2026_15_DEN_LV,2026-12-20,2026,2026,nfl,regular,DEN,LV,A,31,30,W,1,61,REG,-6.5,44.5,-281.0,,,0.7088,miss,over,1.0
+2026_15_DEN_LV,2026-12-20,2026,2026,nfl,regular,LV,DEN,H,30,31,L,-1,61,REG,6.5,44.5,230.0,,,0.2912,cover,over,0.0
 2026_15_IND_TEN,2026-12-20,2026,2026,nfl,regular,IND,TEN,A,14,20,L,-6,34,REG,1.5,47.5,110.0,,,0.4573,miss,under,0.0
 2026_15_IND_TEN,2026-12-20,2026,2026,nfl,regular,TEN,IND,H,20,14,W,6,34,REG,-1.5,47.5,-130.0,,,0.5427,cover,under,1.0
 2026_15_JAX_HOU,2026-12-20,2026,2026,nfl,regular,JAX,HOU,A,16,10,W,6,26,REG,3.5,40.5,170.0,,,0.356,cover,under,0.0
@@ -19347,3 +19351,5 @@ game_id,date,season,season_label,sport,game_type,team,opponent,home_away,score_f
 2026_15_MIA_GB,2026-12-20,2026,2026,nfl,regular,GB,MIA,H,28,7,W,21,35,REG,-13.5,45.5,-1020.0,,,0.8752,cover,under,1.0
 2026_15_NO_TB,2026-12-20,2026,2026,nfl,regular,NO,TB,A,32,20,W,12,52,REG,6.5,43.5,246.0,,,0.2777,cover,over,0.0
 2026_15_NO_TB,2026-12-20,2026,2026,nfl,regular,TB,NO,H,20,32,L,-12,52,REG,-6.5,43.5,-303.0,,,0.7223,miss,over,1.0
+2026_15_NYJ_ARI,2026-12-20,2026,2026,nfl,regular,NYJ,ARI,A,35,14,W,21,49,REG,-4.5,43.5,-220.0,,,0.6605,cover,over,1.0
+2026_15_NYJ_ARI,2026-12-20,2026,2026,nfl,regular,ARI,NYJ,H,14,35,L,-21,49,REG,4.5,43.5,183.0,,,0.3395,miss,over,0.0
