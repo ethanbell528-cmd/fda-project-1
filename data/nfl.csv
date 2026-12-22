@@ -19355,3 +19355,5 @@ game_id,date,season,season_label,sport,game_type,team,opponent,home_away,score_f
 2026_15_NO_TB,2026-12-20,2026,2026,nfl,regular,TB,NO,H,20,32,L,-12,52,REG,-6.5,43.5,-303.0,,,0.7223,miss,over,1.0
 2026_15_NYJ_ARI,2026-12-20,2026,2026,nfl,regular,NYJ,ARI,A,35,14,W,21,49,REG,-4.5,43.5,-220.0,,,0.6605,cover,over,1.0
 2026_15_NYJ_ARI,2026-12-20,2026,2026,nfl,regular,ARI,NYJ,H,14,35,L,-21,49,REG,4.5,43.5,183.0,,,0.3395,miss,over,0.0
+2026_15_NE_KC,2026-12-21,2026,2026,nfl,regular,NE,KC,A,23,20,W,3,43,REG,10.5,36.5,468.0,,,0.1691,cover,over,0.0
+2026_15_NE_KC,2026-12-21,2026,2026,nfl,regular,KC,NE,H,20,23,L,-3,43,REG,-10.5,36.5,-640.0,,,0.8309,miss,over,1.0
