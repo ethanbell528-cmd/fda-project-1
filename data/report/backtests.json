@@ -611,63 +611,63 @@
    "by_role": {
     "QB": {
      "pass_yds": {
-      "n": 461,
-      "mae_formula": 69.8767,
-      "mae_season_to_date_avg": 72.5037
+      "n": 463,
+      "mae_formula": 69.912,
+      "mae_season_to_date_avg": 72.5666
      },
      "pass_td": {
-      "n": 461,
-      "mae_formula": 0.9371,
-      "mae_season_to_date_avg": 1.0001
+      "n": 463,
+      "mae_formula": 0.9339,
+      "mae_season_to_date_avg": 0.9968
      },
      "int": {
-      "n": 461,
-      "mae_formula": 0.6516,
-      "mae_season_to_date_avg": 0.6371
+      "n": 463,
+      "mae_formula": 0.6514,
+      "mae_season_to_date_avg": 0.6369
      },
      "rush_yds": {
-      "n": 461,
-      "mae_formula": 12.2066,
-      "mae_season_to_date_avg": 12.3803
+      "n": 463,
+      "mae_formula": 12.1576,
+      "mae_season_to_date_avg": 12.3369
      }
     },
     "RB": {
      "rush_yds": {
-      "n": 1129,
-      "mae_formula": 20.2669,
-      "mae_season_to_date_avg": 19.9659
+      "n": 1133,
+      "mae_formula": 20.3176,
+      "mae_season_to_date_avg": 20.0338
      },
      "rush_td": {
-      "n": 1129,
-      "mae_formula": 0.3369,
-      "mae_season_to_date_avg": 0.3359
+      "n": 1133,
+      "mae_formula": 0.3364,
+      "mae_season_to_date_avg": 0.3356
      },
      "rec": {
-      "n": 1129,
-      "mae_formula": 1.0736,
-      "mae_season_to_date_avg": 1.1192
+      "n": 1133,
+      "mae_formula": 1.0726,
+      "mae_season_to_date_avg": 1.1183
      },
      "rec_yds": {
-      "n": 1129,
-      "mae_formula": 10.167,
-      "mae_season_to_date_avg": 10.5188
+      "n": 1133,
+      "mae_formula": 10.1605,
+      "mae_season_to_date_avg": 10.5122
      }
     },
     "WR/TE": {
      "rec": {
-      "n": 2797,
-      "mae_formula": 1.3247,
-      "mae_season_to_date_avg": 1.3697
+      "n": 2811,
+      "mae_formula": 1.324,
+      "mae_season_to_date_avg": 1.369
      },
      "rec_yds": {
-      "n": 2797,
-      "mae_formula": 19.1759,
-      "mae_season_to_date_avg": 19.9573
+      "n": 2811,
+      "mae_formula": 19.1632,
+      "mae_season_to_date_avg": 19.943
      },
      "rec_td": {
-      "n": 2797,
-      "mae_formula": 0.2941,
-      "mae_season_to_date_avg": 0.2951
+      "n": 2811,
+      "mae_formula": 0.2938,
+      "mae_season_to_date_avg": 0.2947
      }
     }
    }
@@ -2492,7 +2492,7 @@
     }
    }
   ],
-  "json_vs_sklearn_max_abs_diff_pH": 4.2422115098528224e-07,
+  "json_vs_sklearn_max_abs_diff_pH": 4.2422115131834914e-07,
   "notes": [
    "Holdout seasons were never used to choose Elo constants, features or coefficients.",
    "Elo constants were chosen on seasons 1992-2019 (mean squared error of Elo expected score).",
@@ -4930,7 +4930,7 @@
     }
    }
   ],
-  "json_vs_sklearn_max_abs_diff_pH": 1.0240215252421692e-06,
+  "json_vs_sklearn_max_abs_diff_pH": 1.024021525575236e-06,
   "notes": [
    "Holdout seasons were never used to choose Elo constants, features or coefficients.",
    "Elo constants were chosen on seasons 1992-2019 (mean squared error of Elo expected score).",
@@ -6142,7 +6142,7 @@
     }
    }
   ],
-  "json_vs_sklearn_max_abs_diff_pH": 4.513785072379761e-07,
+  "json_vs_sklearn_max_abs_diff_pH": 4.5137850812615454e-07,
   "notes": [
    "Holdout seasons were never used to choose Elo constants, features or coefficients.",
    "Elo constants were chosen on seasons 1995-2023 (mean squared error of Elo expected score).",
