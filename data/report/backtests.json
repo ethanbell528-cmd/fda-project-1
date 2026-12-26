@@ -1083,9 +1083,9 @@
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": -6.393029154639,
-     "total": 42.093237646657,
-     "pH": 0.308122592949
+     "margin": -6.388302997888,
+     "total": 42.087387334795,
+     "pH": 0.308283877438
     }
    },
    {
@@ -1096,9 +1096,9 @@
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 5.842851970656,
-     "total": 48.840106078769,
-     "pH": 0.666974351518
+     "margin": 5.378311242418,
+     "total": 48.153949575197,
+     "pH": 0.65837531221
     }
    },
    {
@@ -1109,9 +1109,9 @@
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 8.956414453752,
-     "total": 45.961738105868,
-     "pH": 0.763204878031
+     "margin": 8.961140610503,
+     "total": 45.955887794005,
+     "pH": 0.763341557819
     }
    },
    {
@@ -1122,9 +1122,9 @@
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 2.177887375425,
-     "total": 45.401991989592,
-     "pH": 0.570761515549
+     "margin": 3.270610373171,
+     "total": 44.640624877896,
+     "pH": 0.600885719507
     }
    },
    {
@@ -1135,9 +1135,9 @@
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 7.806957005399,
-     "total": 43.256569781783,
-     "pH": 0.701029717548
+     "margin": 7.81168316215,
+     "total": 43.250719469921,
+     "pH": 0.701188234342
     }
    },
    {
@@ -1148,9 +1148,9 @@
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 9.203318052332,
-     "total": 42.371944958675,
-     "pH": 0.773068324412
+     "margin": 9.208044209083,
+     "total": 42.366094646813,
+     "pH": 0.773201002794
     }
    },
    {
@@ -1161,9 +1161,9 @@
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 3.137309040979,
-     "total": 46.275388938974,
-     "pH": 0.599798363337
+     "margin": 3.14203519773,
+     "total": 46.269538627111,
+     "pH": 0.599979926701
     }
    },
    {
@@ -1174,9 +1174,9 @@
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": -4.212136972462,
-     "total": 48.723795124228,
-     "pH": 0.356423403472
+     "margin": -4.20741081571,
+     "total": 48.717944812366,
+     "pH": 0.356596939837
     }
    },
    {
@@ -1187,9 +1187,9 @@
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 0.326361790783,
-     "total": 44.111523995057,
-     "pH": 0.509010448302
+     "margin": 0.331087947534,
+     "total": 44.105673683195,
+     "pH": 0.509199496637
     }
    },
    {
@@ -1200,9 +1200,9 @@
     "homeStarter": null,
     "awayStarter": null,
     "expected": {
-     "margin": 11.239346147349,
-     "total": 42.692463983449,
-     "pH": 0.818280264313
+     "margin": 11.114138156732,
+     "total": 41.878311437805,
+     "pH": 0.819014243085
     }
    }
   ],
