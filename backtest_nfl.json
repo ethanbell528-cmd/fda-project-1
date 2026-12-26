@@ -610,63 +610,63 @@
   "by_role": {
    "QB": {
     "pass_yds": {
-     "n": 463,
-     "mae_formula": 69.912,
-     "mae_season_to_date_avg": 72.5666
+     "n": 469,
+     "mae_formula": 69.8236,
+     "mae_season_to_date_avg": 72.4414
     },
     "pass_td": {
-     "n": 463,
-     "mae_formula": 0.9339,
-     "mae_season_to_date_avg": 0.9968
+     "n": 469,
+     "mae_formula": 0.9322,
+     "mae_season_to_date_avg": 0.994
     },
     "int": {
-     "n": 463,
-     "mae_formula": 0.6514,
-     "mae_season_to_date_avg": 0.6369
+     "n": 469,
+     "mae_formula": 0.656,
+     "mae_season_to_date_avg": 0.6409
     },
     "rush_yds": {
-     "n": 463,
-     "mae_formula": 12.1576,
-     "mae_season_to_date_avg": 12.3369
+     "n": 469,
+     "mae_formula": 12.1074,
+     "mae_season_to_date_avg": 12.2762
     }
    },
    "RB": {
     "rush_yds": {
-     "n": 1133,
-     "mae_formula": 20.3176,
-     "mae_season_to_date_avg": 20.0338
+     "n": 1150,
+     "mae_formula": 20.267,
+     "mae_season_to_date_avg": 19.9879
     },
     "rush_td": {
-     "n": 1133,
-     "mae_formula": 0.3364,
+     "n": 1150,
+     "mae_formula": 0.3362,
      "mae_season_to_date_avg": 0.3356
     },
     "rec": {
-     "n": 1133,
-     "mae_formula": 1.0726,
-     "mae_season_to_date_avg": 1.1183
+     "n": 1150,
+     "mae_formula": 1.0718,
+     "mae_season_to_date_avg": 1.1167
     },
     "rec_yds": {
-     "n": 1133,
-     "mae_formula": 10.1605,
-     "mae_season_to_date_avg": 10.5122
+     "n": 1150,
+     "mae_formula": 10.1293,
+     "mae_season_to_date_avg": 10.4716
     }
    },
    "WR/TE": {
     "rec": {
-     "n": 2811,
-     "mae_formula": 1.324,
-     "mae_season_to_date_avg": 1.369
+     "n": 2846,
+     "mae_formula": 1.3261,
+     "mae_season_to_date_avg": 1.3702
     },
     "rec_yds": {
-     "n": 2811,
-     "mae_formula": 19.1632,
-     "mae_season_to_date_avg": 19.943
+     "n": 2846,
+     "mae_formula": 19.1683,
+     "mae_season_to_date_avg": 19.9229
     },
     "rec_td": {
-     "n": 2811,
-     "mae_formula": 0.2938,
-     "mae_season_to_date_avg": 0.2947
+     "n": 2846,
+     "mae_formula": 0.2932,
+     "mae_season_to_date_avg": 0.2941
     }
    }
   }
