@@ -19367,3 +19367,5 @@ game_id,date,season,season_label,sport,game_type,team,opponent,home_away,score_f
 2026_16_LA_SEA,2026-12-25,2026,2026,nfl,regular,SEA,LA,H,20,13,W,7,33,REG,-3.5,38.5,-205.0,,,0.6456,cover,under,1.0
 2026_16_CIN_IND,2026-12-26,2026,2026,nfl,regular,CIN,IND,A,41,23,W,18,64,REG,-9.5,53.5,-470.0,,,0.7928,cover,over,1.0
 2026_16_CIN_IND,2026-12-26,2026,2026,nfl,regular,IND,CIN,H,23,41,L,-18,64,REG,9.5,53.5,364.0,,,0.2072,miss,over,0.0
+2026_16_WAS_MIN,2026-12-26,2026,2026,nfl,regular,WAS,MIN,A,17,10,W,7,27,REG,7.0,41.5,250.0,,,0.2746,cover,under,0.0
+2026_16_WAS_MIN,2026-12-26,2026,2026,nfl,regular,MIN,WAS,H,10,17,L,-7,27,REG,-7.0,41.5,-308.0,,,0.7254,miss,under,1.0
