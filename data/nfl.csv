@@ -19375,6 +19375,8 @@ game_id,date,season,season_label,sport,game_type,team,opponent,home_away,score_f
 2026_16_CAR_PIT,2026-12-27,2026,2026,nfl,regular,PIT,CAR,H,6,16,L,-10,22,REG,3.0,42.5,148.0,,,0.3874,miss,under,0.0
 2026_16_CLE_BAL,2026-12-27,2026,2026,nfl,regular,CLE,BAL,A,20,23,L,-3,43,OT,3.0,42.5,128.0,,,0.421,push,over,0.0
 2026_16_CLE_BAL,2026-12-27,2026,2026,nfl,regular,BAL,CLE,H,23,20,W,3,43,OT,-3.0,42.5,-152.0,,,0.579,push,over,1.0
+2026_16_JAX_DAL,2026-12-27,2026,2026,nfl,regular,JAX,DAL,A,30,24,W,6,54,REG,-3.0,57.5,-163.0,,,0.596,cover,under,1.0
+2026_16_JAX_DAL,2026-12-27,2026,2026,nfl,regular,DAL,JAX,H,24,30,L,-6,54,REG,3.0,57.5,138.0,,,0.404,miss,under,0.0
 2026_16_LAC_MIA,2026-12-27,2026,2026,nfl,regular,LAC,MIA,A,22,20,W,2,42,REG,-4.5,42.5,-225.0,,,0.6652,miss,under,1.0
 2026_16_LAC_MIA,2026-12-27,2026,2026,nfl,regular,MIA,LAC,H,20,22,L,-2,42,REG,4.5,42.5,187.0,,,0.3348,cover,under,0.0
 2026_16_NE_NYJ,2026-12-27,2026,2026,nfl,regular,NE,NYJ,A,0,34,L,-34,34,REG,2.5,41.5,109.0,,,0.4593,miss,under,0.0
