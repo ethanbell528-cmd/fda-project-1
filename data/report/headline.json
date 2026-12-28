@@ -1,6 +1,6 @@
 {
- "rows": 397402,
- "games": 198701,
+ "rows": 397426,
+ "games": 198713,
  "games_with_market": 91446,
  "sports": 5,
  "sport_list": [
@@ -13,7 +13,7 @@
  "first_season": 1990,
  "last_date": "2026-12-27",
  "last_date_text": "December 27, 2026",
- "player_rows": 686234,
+ "player_rows": 686499,
  "teams": 176,
  "per_sport": [
   {
@@ -27,8 +27,8 @@
   },
   {
    "sport": "nba",
-   "rows": 91302,
-   "games": 45651,
+   "rows": 91326,
+   "games": 45663,
    "first": "1990-91",
    "last": "2026-27",
    "seasons": 37,
