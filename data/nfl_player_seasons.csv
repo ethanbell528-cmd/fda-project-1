@@ -19028,71 +19028,74 @@ season,game_type,player_id,player,position,team,games,pass_att,completions,pass_
 2025,regular,00-0035659,Terry McLaurin,WR,WAS,10,0,0,0,0,0,0,0,0,60,38,582,3
 2025,regular,00-0037742,Treylon Burks,WR,WAS,8,0,0,0,0,0,0,0,0,22,10,130,1
 2025,regular,00-0030061,Zach Ertz,TE,WAS,13,0,0,0,0,0,0,0,0,72,50,504,4
-2026,regular,00-0037157,Bam Knight,RB,ARI,9,0,0,0,0,0,54,294,0,13,8,59,0
-2026,regular,00-0041561,Carson Beck,QB,ARI,2,40,24,259,2,3,2,6,0,0,0,0,0
+2026,regular,00-0037157,Bam Knight,RB,ARI,10,0,0,0,0,0,54,294,0,13,8,59,0
+2026,regular,00-0041561,Carson Beck,QB,ARI,3,72,39,405,2,6,6,28,0,0,0,0,0
 2026,regular,00-0036331,Devin Duvernay,WR,ARI,12,0,0,0,0,0,0,0,0,7,6,57,0
 2026,regular,00-0039041,Elijah Higgins,TE,ARI,12,0,0,0,0,0,0,0,0,25,20,189,1
 2026,regular,00-0038397,Evan Hull,RB,ARI,4,0,0,0,0,0,7,21,0,2,0,0,0
 2026,regular,00-0035289,Gardner Minshew,QB,ARI,2,53,38,354,3,0,1,4,0,0,0,0,0
-2026,regular,00-0041368,Harrison Wallace III,WR,ARI,5,0,0,0,0,0,0,0,0,33,23,293,1
+2026,regular,00-0041368,Harrison Wallace III,WR,ARI,6,0,0,0,0,0,1,8,0,40,27,335,1
 2026,regular,00-0037004,Hunter Long,TE,ARI,9,0,0,0,0,0,0,0,0,6,5,43,0
 2026,regular,00-0033119,Jacoby Brissett,QB,ARI,8,305,193,1719,10,7,29,87,1,1,1,7,0
 2026,regular,00-0038640,Jalen Brooks,WR,ARI,6,0,0,0,0,0,0,0,0,17,5,81,0
-2026,regular,00-0041027,Jeremiyah Love,RB,ARI,6,0,0,0,0,0,76,268,1,14,11,36,1
+2026,regular,00-0041027,Jeremiyah Love,RB,ARI,7,0,0,0,0,0,89,334,1,17,14,78,1
 2026,regular,00-0037267,Jerome Ford,RB,ARI,1,0,0,0,0,0,3,9,0,0,0,0,0
 2026,regular,00-0026300,Josh Johnson,QB,ARI,3,48,26,227,2,3,4,7,0,0,0,0,0
-2026,regular,00-0040534,Ke'Shawn Williams,WR,ARI,2,0,0,0,0,0,0,0,0,0,0,0,0
+2026,regular,00-0040534,Ke'Shawn Williams,WR,ARI,3,0,0,0,0,0,0,0,0,0,0,0,0
 2026,regular,00-0039577,Kedon Slovis,QB,ARI,3,51,32,524,4,3,6,19,0,0,0,0,0
 2026,regular,00-0033307,Kendrick Bourne,WR,ARI,7,0,0,0,0,0,0,0,0,38,26,263,0
 2026,regular,00-0036510,Kenny Yeboah,TE,ARI,1,0,0,0,0,0,0,0,0,0,0,0,0
 2026,regular,00-0039849,Marvin Harrison Jr.,WR,ARI,4,0,0,0,0,0,0,0,0,13,5,85,1
 2026,regular,00-0038559,Michael Wilson,WR,ARI,9,1,1,7,0,0,3,28,0,88,51,546,2
 2026,regular,00-0032208,Phillip Dorsett,WR,ARI,1,0,0,0,0,0,0,0,0,1,0,0,0
-2026,regular,00-0041070,Reggie Virgil,WR,ARI,5,0,0,0,0,0,0,0,0,25,10,247,3
-2026,regular,00-0036646,Simi Fehoko,WR,ARI,12,0,0,0,0,0,3,7,0,22,10,117,1
+2026,regular,00-0041070,Reggie Virgil,WR,ARI,6,0,0,0,0,0,0,0,0,32,12,272,3
+2026,regular,00-0036646,Simi Fehoko,WR,ARI,13,0,0,0,0,0,3,7,0,25,12,128,1
 2026,regular,00-0037277,Teagan Quitoriano,TE,ARI,2,0,0,0,0,0,0,0,0,3,3,23,2
-2026,regular,00-0037744,Trey McBride,TE,ARI,14,0,0,0,0,0,1,4,0,137,102,891,7
-2026,regular,00-0037263,Tyler Allgeier,RB,ARI,14,0,0,0,0,0,165,678,3,30,26,154,2
+2026,regular,00-0037744,Trey McBride,TE,ARI,15,0,0,0,0,0,1,4,0,146,104,913,7
+2026,regular,00-0037263,Tyler Allgeier,RB,ARI,15,0,0,0,0,0,175,749,4,32,28,158,2
 2026,regular,00-0033891,Zay Jones,WR,ARI,3,0,0,0,0,0,1,1,0,5,2,23,0
 2026,regular,00-0027973,Andy Dalton,QB,ATL,3,118,70,812,6,3,5,2,0,0,0,0,0
+2026,regular,00-0040438,Antwane Wells Jr.,WR,ATL,1,0,0,0,0,0,0,0,0,1,0,0,0
 2026,regular,00-0032392,Austin Hooper,TE,ATL,10,0,0,0,0,0,0,0,0,17,12,94,1
 2026,regular,00-0040432,Beaux Collins,WR,ATL,3,0,0,0,0,0,0,0,0,4,1,6,0
 2026,regular,00-0038542,Bijan Robinson,RB,ATL,14,0,0,0,0,0,258,1219,7,65,49,422,2
-2026,regular,00-0037746,Brian Robinson,RB,ATL,7,0,0,0,0,0,64,247,4,9,7,42,0
-2026,regular,00-0036429,Charlie Woerner,TE,ATL,11,0,0,0,0,0,3,14,0,13,7,54,1
-2026,regular,00-0036463,Chris Blair,WR,ATL,10,0,0,0,0,0,0,0,0,17,6,64,0
+2026,regular,00-0037746,Brian Robinson,RB,ATL,8,0,0,0,0,0,72,276,4,11,9,45,0
+2026,regular,00-0036429,Charlie Woerner,TE,ATL,12,0,0,0,0,0,3,14,0,14,7,54,1
+2026,regular,00-0036463,Chris Blair,WR,ATL,11,0,0,0,0,0,0,0,0,19,8,74,0
 2026,regular,00-0033662,Cooper Rush,QB,ATL,2,39,22,229,1,4,2,20,0,0,0,0,0
+2026,regular,00-0035710,Daniel Jones,QB,ATL,1,31,20,196,0,1,0,0,0,0,0,0,0
 2026,regular,00-0037238,Drake London,WR,ATL,14,0,0,0,0,0,2,4,0,113,72,1123,3
 2026,regular,00-0041194,Jack Strand,QB,ATL,1,15,8,59,0,1,2,16,0,0,0,0,0
-2026,regular,00-0037741,Jahan Dotson,WR,ATL,12,0,0,0,0,0,0,0,0,49,24,503,3
-2026,regular,00-0041129,Jam Miller,RB,ATL,2,0,0,0,0,0,4,18,0,1,1,8,0
-2026,regular,00-0036906,Khalil Herbert,RB,ATL,7,0,0,0,0,0,7,28,0,14,11,79,0
-2026,regular,00-0036970,Kyle Pitts,TE,ATL,14,0,0,0,0,0,0,0,0,68,45,418,5
+2026,regular,00-0037741,Jahan Dotson,WR,ATL,13,0,0,0,0,0,0,0,0,56,29,580,3
+2026,regular,00-0041129,Jam Miller,RB,ATL,3,0,0,0,0,0,6,22,0,1,1,8,0
+2026,regular,00-0036906,Khalil Herbert,RB,ATL,8,0,0,0,0,0,7,28,0,17,13,91,0
+2026,regular,00-0036970,Kyle Pitts,TE,ATL,15,0,0,0,0,0,0,0,0,74,48,454,5
 2026,regular,00-0039917,Michael Penix Jr.,QB,ATL,10,264,161,1905,10,10,30,111,1,0,0,0,0
-2026,regular,00-0037317,Nick Muse,TE,ATL,8,0,0,0,0,0,0,0,0,2,2,2,1
-2026,regular,00-0035208,Olamide Zaccheaus,WR,ATL,11,0,0,0,0,0,0,0,0,21,8,43,0
+2026,regular,00-0037317,Nick Muse,TE,ATL,9,0,0,0,0,0,0,0,0,2,2,2,1
+2026,regular,00-0035208,Olamide Zaccheaus,WR,ATL,12,0,0,0,0,0,0,0,0,24,10,62,0
 2026,regular,00-0036212,Tua Tagovailoa,QB,ATL,1,3,2,34,0,1,0,0,0,0,0,0,0
-2026,regular,00-0041044,Zachariah Branch,WR,ATL,11,0,0,0,0,0,3,16,0,26,18,181,1
+2026,regular,00-0041044,Zachariah Branch,WR,ATL,12,0,0,0,0,0,3,16,0,31,22,220,1
 2026,regular,00-0032398,Chris Moore,WR,BAL,4,0,0,0,0,0,0,0,0,7,3,63,1
-2026,regular,00-0032764,Derrick Henry,RB,BAL,14,1,1,-3,0,0,243,942,13,32,25,109,1
-2026,regular,00-0036331,Devin Duvernay,WR,BAL,1,0,0,0,0,0,0,0,0,0,0,0,0
+2026,regular,00-0032764,Derrick Henry,RB,BAL,15,1,1,-3,0,0,260,966,13,32,25,109,1
+2026,regular,00-0036331,Devin Duvernay,WR,BAL,2,0,0,0,0,0,0,0,0,0,0,0,0
 2026,regular,00-0039792,Devontez Walker,WR,BAL,8,0,0,0,0,0,1,1,0,14,7,179,1
 2026,regular,00-0034798,Durham Smythe,TE,BAL,3,0,0,0,0,0,0,0,0,2,1,4,0
-2026,regular,00-0040876,Elijah Sarratt,WR,BAL,2,0,0,0,0,0,0,0,0,2,1,13,0
-2026,regular,00-0040259,Gage Larvadain,WR,BAL,2,1,0,0,0,0,0,0,0,0,0,0,0
-2026,regular,00-0040870,Ja'Kobi Lane,WR,BAL,8,0,0,0,0,0,0,0,0,36,19,293,0
-2026,regular,00-0033119,Jacoby Brissett,QB,BAL,5,178,112,1351,5,4,15,8,0,0,0,0,0
+2026,regular,00-0040876,Elijah Sarratt,WR,BAL,3,0,0,0,0,0,0,0,0,3,2,29,1
+2026,regular,00-0040259,Gage Larvadain,WR,BAL,3,1,0,0,0,0,0,0,0,1,1,6,0
+2026,regular,00-0040870,Ja'Kobi Lane,WR,BAL,9,0,0,0,0,0,0,0,0,43,24,371,0
+2026,regular,00-0033119,Jacoby Brissett,QB,BAL,6,211,134,1568,6,5,19,21,0,0,0,0,0
 2026,regular,00-0040981,Joe Fagnano,QB,BAL,2,39,20,151,0,3,6,16,0,0,0,0,0
-2026,regular,00-0040887,Josh Cuevas,TE,BAL,11,0,0,0,0,0,0,0,0,23,18,204,3
-2026,regular,00-0034975,Justice Hill,RB,BAL,14,0,0,0,0,0,61,469,3,53,40,250,0
+2026,regular,00-0040887,Josh Cuevas,TE,BAL,12,0,0,0,0,0,0,0,0,23,18,204,3
+2026,regular,00-0034975,Justice Hill,RB,BAL,15,0,0,0,0,0,77,571,4,55,41,251,0
 2026,regular,00-0040075,LaJohntay Wester,WR,BAL,11,0,0,0,0,0,0,0,0,6,5,58,0
 2026,regular,00-0034796,Lamar Jackson,QB,BAL,5,97,68,967,6,1,19,144,1,0,0,0,0
-2026,regular,00-0034753,Mark Andrews,TE,BAL,14,0,0,0,0,0,2,0,0,63,48,395,1
-2026,regular,00-0040879,Matthew Hibner,TE,BAL,10,0,0,0,0,0,0,0,0,18,13,179,1
-2026,regular,00-0039796,Rasheen Ali,RB,BAL,10,0,0,0,0,0,6,24,0,0,0,0,0
+2026,regular,00-0034753,Mark Andrews,TE,BAL,15,0,0,0,0,0,2,0,0,69,53,434,1
+2026,regular,00-0040879,Matthew Hibner,TE,BAL,11,0,0,0,0,0,0,0,0,22,17,197,1
+2026,regular,00-0032394,Nick Vannett,TE,BAL,1,0,0,0,0,0,0,0,0,0,0,0,0
+2026,regular,00-0039796,Rasheen Ali,RB,BAL,11,0,0,0,0,0,6,24,0,0,0,0,0
 2026,regular,00-0036550,Rashod Bateman,WR,BAL,13,0,0,0,0,0,0,0,0,45,25,403,2
 2026,regular,00-0035993,Tyler Huntley,QB,BAL,5,110,76,727,4,1,18,76,1,0,0,0,0
-2026,regular,00-0039064,Zay Flowers,WR,BAL,13,0,0,0,0,0,10,42,0,108,72,1043,5
+2026,regular,00-0039064,Zay Flowers,WR,BAL,14,0,0,0,0,0,10,42,0,118,77,1102,5
 2026,regular,00-0034827,DJ Moore,WR,BUF,13,0,0,0,0,0,6,16,0,79,53,797,8
 2026,regular,00-0038933,Dalton Kincaid,TE,BUF,14,0,0,0,0,0,0,0,0,67,50,636,4
 2026,regular,00-0035689,Dawson Knox,TE,BUF,14,0,0,0,0,0,1,0,0,30,19,143,1
@@ -19113,23 +19116,23 @@ season,game_type,player_id,player,position,team,games,pass_att,completions,pass_
 2026,regular,00-0038679,Tyrell Shavers,WR,BUF,6,0,0,0,0,0,0,0,0,7,2,20,1
 2026,regular,00-0036265,AJ Dillon,RB,CAR,4,0,0,0,0,0,17,43,0,2,2,3,0
 2026,regular,00-0040394,Anthony Tyus III,RB,CAR,11,0,0,0,0,0,3,23,1,0,0,0,0
-2026,regular,00-0039150,Bryce Young,QB,CAR,14,496,316,3862,30,7,18,52,1,0,0,0,0
-2026,regular,00-0038840,Brycen Tremayne,WR,CAR,14,0,0,0,0,0,0,0,0,16,9,138,0
-2026,regular,00-0036555,Chuba Hubbard,RB,CAR,14,0,0,0,0,0,274,1354,17,54,44,341,2
+2026,regular,00-0039150,Bryce Young,QB,CAR,15,530,334,4034,31,7,23,76,1,0,0,0,0
+2026,regular,00-0038840,Brycen Tremayne,WR,CAR,15,0,0,0,0,0,0,0,0,17,10,142,0
+2026,regular,00-0036555,Chuba Hubbard,RB,CAR,15,0,0,0,0,0,301,1478,18,58,46,354,2
 2026,regular,00-0031610,Darren Waller,TE,CAR,12,0,0,0,0,0,0,0,0,48,32,410,5
-2026,regular,00-0033589,David Moore,WR,CAR,7,0,0,0,0,0,0,0,0,4,1,27,0
+2026,regular,00-0033589,David Moore,WR,CAR,8,0,0,0,0,0,0,0,0,4,1,27,0
 2026,regular,00-0036825,Feleipe Franks,TE,CAR,8,0,0,0,0,0,0,0,0,0,0,0,0
 2026,regular,00-0040265,Ja'Seem Reed,WR,CAR,1,0,0,0,0,0,0,0,0,1,0,0,0
 2026,regular,00-0039356,Ja'Tavion Sanders,TE,CAR,1,0,0,0,0,0,0,0,0,1,0,0,0
-2026,regular,00-0039491,Jalen Coker,WR,CAR,13,0,0,0,0,0,2,0,0,85,53,720,4
+2026,regular,00-0039491,Jalen Coker,WR,CAR,14,0,0,0,0,0,2,0,0,94,58,758,5
 2026,regular,00-0040218,Jimmy Horn Jr.,WR,CAR,1,0,0,0,0,0,0,0,0,1,0,0,0
-2026,regular,00-0037614,John Metchie III,WR,CAR,12,0,0,0,0,0,0,0,0,33,22,273,2
-2026,regular,00-0039344,Jonathon Brooks,RB,CAR,5,0,0,0,0,0,29,114,0,7,6,81,1
+2026,regular,00-0037614,John Metchie III,WR,CAR,13,0,0,0,0,0,0,0,0,34,22,273,2
+2026,regular,00-0039344,Jonathon Brooks,RB,CAR,6,0,0,0,0,0,35,139,0,8,6,81,1
 2026,regular,00-0038102,Kenny Pickett,QB,CAR,4,6,4,64,0,0,5,33,0,0,0,0,0
 2026,regular,00-0040187,Mitchell Evans,TE,CAR,14,0,0,0,0,0,1,1,0,30,26,265,2
-2026,regular,00-0040124,Tetairoa McMillan,WR,CAR,14,0,0,0,0,0,0,0,0,115,76,1144,8
-2026,regular,00-0037005,Tommy Tremble,TE,CAR,14,0,0,0,0,0,0,0,0,57,42,427,6
-2026,regular,00-0040644,Trevor Etienne,RB,CAR,10,0,0,0,0,0,22,43,0,5,5,33,0
+2026,regular,00-0040124,Tetairoa McMillan,WR,CAR,15,0,0,0,0,0,0,0,0,130,86,1261,8
+2026,regular,00-0037005,Tommy Tremble,TE,CAR,15,0,0,0,0,0,1,-1,0,60,42,427,6
+2026,regular,00-0040644,Trevor Etienne,RB,CAR,11,0,0,0,0,0,22,43,0,5,5,33,0
 2026,regular,00-0039342,Xavier Legette,WR,CAR,3,0,0,0,0,0,0,0,0,6,2,64,0
 2026,regular,00-0039918,Caleb Williams,QB,CHI,12,385,252,3039,19,7,56,243,3,1,1,11,0
 2026,regular,00-0028986,Case Keenum,QB,CHI,2,53,35,355,2,1,5,10,1,0,0,0,0
@@ -19171,22 +19174,22 @@ season,game_type,player_id,player,position,team,games,pass_att,completions,pass_
 2026,regular,00-0034613,Tanner Hudson,TE,CIN,4,0,0,0,0,0,0,0,0,7,7,33,1
 2026,regular,00-0036410,Tee Higgins,WR,CIN,13,0,0,0,0,0,0,0,0,92,65,1012,9
 2026,regular,00-0039373,Audric Estime,RB,CLE,1,0,0,0,0,0,9,19,1,0,0,0,0
-2026,regular,00-0038710,Blake Whiteheart,TE,CLE,11,0,0,0,0,0,0,0,0,8,4,48,1
-2026,regular,00-0041131,Carsen Ryan,TE,CLE,4,0,0,0,0,0,0,0,0,1,1,18,0
-2026,regular,00-0041037,Denzel Boston,WR,CLE,13,0,0,0,0,0,0,0,0,70,37,570,3
+2026,regular,00-0038710,Blake Whiteheart,TE,CLE,12,0,0,0,0,0,0,0,0,9,5,53,1
+2026,regular,00-0041131,Carsen Ryan,TE,CLE,5,0,0,0,0,0,0,0,0,2,2,30,0
+2026,regular,00-0041037,Denzel Boston,WR,CLE,14,0,0,0,0,0,0,0,0,76,42,649,4
 2026,regular,00-0033537,Deshaun Watson,QB,CLE,10,326,212,2388,8,4,63,292,2,0,0,0,0
-2026,regular,00-0040162,Dylan Sampson,RB,CLE,9,0,0,0,0,0,45,208,1,39,28,248,0
-2026,regular,00-0040663,Harold Fannin Jr.,TE,CLE,14,0,0,0,0,0,1,-3,0,92,68,816,5
+2026,regular,00-0040162,Dylan Sampson,RB,CLE,10,0,0,0,0,0,53,236,1,44,32,266,0
+2026,regular,00-0040663,Harold Fannin Jr.,TE,CLE,15,0,0,0,0,0,1,-3,0,100,73,875,5
 2026,regular,00-0040782,Isaiah Bond,WR,CLE,8,0,0,0,0,0,0,0,0,9,5,86,0
 2026,regular,00-0038794,Jaleel McLaughlin,RB,CLE,5,0,0,0,0,0,11,72,1,6,4,14,0
-2026,regular,00-0036407,Jerry Jeudy,WR,CLE,13,0,0,0,0,0,0,0,0,47,32,393,2
-2026,regular,00-0041547,KC Concepcion,WR,CLE,14,0,0,0,0,0,12,44,1,87,59,719,2
-2026,regular,00-0039920,Malachi Corley,WR,CLE,13,0,0,0,0,0,0,0,0,5,4,42,0
-2026,regular,00-0040784,Quinshon Judkins,RB,CLE,11,0,0,0,0,0,150,522,4,34,29,220,0
-2026,regular,00-0040466,Raheim Sanders,RB,CLE,9,0,0,0,0,0,48,191,3,14,13,88,0
-2026,regular,00-0040668,Shedeur Sanders,QB,CLE,7,114,81,951,5,2,33,148,0,0,0,0,0
-2026,regular,00-0036630,Tylan Wallace,WR,CLE,9,0,0,0,0,0,0,0,0,12,9,77,0
-2026,regular,00-0037340,Zaire Mitchell-Paden,TE,CLE,5,0,0,0,0,0,0,0,0,0,0,0,0
+2026,regular,00-0036407,Jerry Jeudy,WR,CLE,14,0,0,0,0,0,0,0,0,48,33,405,2
+2026,regular,00-0041547,KC Concepcion,WR,CLE,15,0,0,0,0,0,12,44,1,94,62,744,2
+2026,regular,00-0039920,Malachi Corley,WR,CLE,14,0,0,0,0,0,0,0,0,7,5,59,0
+2026,regular,00-0040784,Quinshon Judkins,RB,CLE,12,0,0,0,0,0,159,558,4,35,30,224,0
+2026,regular,00-0040466,Raheim Sanders,RB,CLE,10,0,0,0,0,0,49,194,3,15,14,89,0
+2026,regular,00-0040668,Shedeur Sanders,QB,CLE,8,151,104,1183,6,2,37,162,0,0,0,0,0
+2026,regular,00-0036630,Tylan Wallace,WR,CLE,10,0,0,0,0,0,0,0,0,14,9,77,0
+2026,regular,00-0037340,Zaire Mitchell-Paden,TE,CLE,6,0,0,0,0,0,0,0,0,0,0,0,0
 2026,regular,00-0039530,Brevyn Spann-Ford,TE,DAL,14,0,0,0,0,0,1,1,0,32,22,226,1
 2026,regular,00-0040930,Camden Brown,WR,DAL,4,0,0,0,0,0,0,0,0,2,1,19,0
 2026,regular,00-0036358,CeeDee Lamb,WR,DAL,14,0,0,0,0,0,2,-6,0,156,102,1362,10
@@ -19367,22 +19370,23 @@ season,game_type,player_id,player,position,team,games,pass_att,completions,pass_
 2026,regular,00-0038359,Xavier Smith,WR,LA,9,0,0,0,0,0,4,19,1,9,7,64,1
 2026,regular,00-0040039,Amar Johnson,RB,LAC,2,0,0,0,0,0,0,0,0,0,0,0,0
 2026,regular,00-0041550,Brenen Thompson,WR,LAC,1,0,0,0,0,0,0,0,0,3,1,13,0
-2026,regular,00-0038046,Charlie Kolar,TE,LAC,12,0,0,0,0,0,1,3,0,34,23,219,1
+2026,regular,00-0038046,Charlie Kolar,TE,LAC,13,0,0,0,0,0,1,3,0,38,26,263,1
 2026,regular,00-0040464,DJ Uiagalelei,QB,LAC,2,41,17,204,1,1,5,25,0,0,0,0,0
-2026,regular,00-0033885,David Njoku,TE,LAC,7,0,0,0,0,0,0,0,0,28,19,198,0
-2026,regular,00-0038573,Derius Davis,WR,LAC,13,0,0,0,0,0,2,1,0,11,7,79,2
+2026,regular,00-0033885,David Njoku,TE,LAC,8,0,0,0,0,0,0,0,0,33,21,219,0
+2026,regular,00-0038573,Derius Davis,WR,LAC,14,0,0,0,0,0,2,1,0,13,7,79,2
 2026,regular,00-0039489,Hayden Rucci,TE,LAC,4,0,0,0,0,0,0,0,0,1,1,7,1
-2026,regular,00-0036355,Justin Herbert,QB,LAC,13,373,235,2603,13,14,64,352,3,1,0,0,0
-2026,regular,00-0040184,KeAndre Lambert-Smith,WR,LAC,7,0,0,0,0,0,0,0,0,19,8,126,0
-2026,regular,00-0038454,Keaton Mitchell,RB,LAC,13,0,0,0,0,0,54,191,0,30,21,117,1
+2026,regular,00-0036355,Justin Herbert,QB,LAC,14,404,256,2816,14,14,67,366,4,1,0,0,0
+2026,regular,00-0040184,KeAndre Lambert-Smith,WR,LAC,8,0,0,0,0,0,0,0,0,20,9,131,0
+2026,regular,00-0038454,Keaton Mitchell,RB,LAC,14,0,0,0,0,0,58,198,0,31,21,117,1
 2026,regular,00-0039391,Kimani Vidal,RB,LAC,10,0,0,0,0,0,50,217,1,25,17,108,1
-2026,regular,00-0039915,Ladd McConkey,WR,LAC,11,0,0,0,0,0,0,0,0,58,39,566,4
+2026,regular,00-0039915,Ladd McConkey,WR,LAC,12,0,0,0,0,0,0,0,0,64,44,618,4
+2026,regular,00-0040461,Luke Grimm,WR,LAC,1,0,0,0,0,0,0,0,0,0,0,0,0
 2026,regular,00-0034272,Marquez Valdes-Scantling,WR,LAC,3,0,0,0,0,0,0,0,0,5,2,22,0
-2026,regular,00-0040666,Omarion Hampton,RB,LAC,14,0,0,0,0,0,204,808,6,24,20,115,0
-2026,regular,00-0040189,Oronde Gadsden II,TE,LAC,13,0,0,0,0,0,1,2,0,37,23,209,2
+2026,regular,00-0040666,Omarion Hampton,RB,LAC,15,0,0,0,0,0,227,881,6,26,22,130,0
+2026,regular,00-0040189,Oronde Gadsden II,TE,LAC,14,0,0,0,0,0,1,2,0,38,24,247,2
 2026,regular,00-0040331,Patrick Herbert,TE,LAC,1,0,0,0,0,0,0,0,0,0,0,0,0
-2026,regular,00-0038544,Quentin Johnston,WR,LAC,13,0,0,0,0,0,4,9,0,57,29,514,2
-2026,regular,00-0038614,Scott Matlock,RB,LAC,3,0,0,0,0,0,0,0,0,0,0,0,0
+2026,regular,00-0038544,Quentin Johnston,WR,LAC,14,0,0,0,0,0,4,9,0,64,35,548,3
+2026,regular,00-0038614,Scott Matlock,RB,LAC,4,0,0,0,0,0,0,0,0,1,1,4,0
 2026,regular,00-0040311,Theo Wease Jr.,WR,LAC,3,0,0,0,0,0,0,0,0,5,3,37,0
 2026,regular,00-0040727,Tre Harris,WR,LAC,11,1,0,0,0,0,0,0,0,53,36,442,0
 2026,regular,00-0038579,Aidan O'Connell,QB,LV,1,12,6,92,1,0,0,0,0,0,0,0,0
@@ -19402,22 +19406,23 @@ season,game_type,player_id,player,position,team,games,pass_att,completions,pass_
 2026,regular,00-0039066,Michael Mayer,TE,LV,14,0,0,0,0,0,1,2,0,69,52,526,2
 2026,regular,00-0040878,Mike Washington Jr.,RB,LV,14,0,0,0,0,0,117,481,1,8,4,15,0
 2026,regular,00-0038563,Tre Tucker,WR,LV,14,0,0,0,0,0,3,-1,0,79,44,709,6
-2026,regular,00-0041523,Caleb Douglas,WR,MIA,11,0,0,0,0,0,0,0,0,65,35,576,3
+2026,regular,00-0040302,A.J. Henning,WR,MIA,1,0,0,0,0,0,0,0,0,0,0,0,0
+2026,regular,00-0041523,Caleb Douglas,WR,MIA,12,0,0,0,0,0,0,0,0,78,43,756,3
 2026,regular,00-0038930,Carlos Washington,RB,MIA,3,0,0,0,0,0,0,0,0,3,2,15,0
-2026,regular,00-0041525,Chris Bell,WR,MIA,13,0,0,0,0,0,5,15,0,49,23,268,1
+2026,regular,00-0041525,Chris Bell,WR,MIA,14,0,0,0,0,0,6,49,0,54,27,300,1
 2026,regular,00-0041436,DJ Herman,RB,MIA,7,0,0,0,0,0,0,0,0,8,5,53,0
 2026,regular,00-0039040,De'Von Achane,RB,MIA,3,0,0,0,0,0,34,127,0,12,7,49,0
-2026,regular,00-0037252,Greg Dulcich,TE,MIA,13,0,0,0,0,0,0,0,0,59,42,406,1
+2026,regular,00-0037252,Greg Dulcich,TE,MIA,14,0,0,0,0,0,0,0,0,64,43,412,1
 2026,regular,00-0036387,Jalen Reagor,WR,MIA,3,0,0,0,0,0,0,0,0,3,1,6,0
 2026,regular,00-0037666,Jalen Tolbert,WR,MIA,9,0,0,0,0,0,0,0,0,17,9,174,1
 2026,regular,00-0038728,Jared Wayne,WR,MIA,1,0,0,0,0,0,0,0,0,0,0,0,0
-2026,regular,00-0039874,Jaylen Wright,RB,MIA,12,0,0,0,0,0,56,107,1,11,8,57,0
-2026,regular,00-0041096,Kaytron Allen,RB,MIA,8,0,0,0,0,0,26,81,0,5,4,53,0
-2026,regular,00-0041529,Kevin Coleman Jr.,WR,MIA,13,0,0,0,0,0,4,28,0,41,17,220,3
+2026,regular,00-0039874,Jaylen Wright,RB,MIA,13,0,0,0,0,0,57,120,1,11,8,57,0
+2026,regular,00-0041096,Kaytron Allen,RB,MIA,9,0,0,0,0,0,33,106,1,5,4,53,0
+2026,regular,00-0041529,Kevin Coleman Jr.,WR,MIA,14,0,0,0,0,0,5,35,0,44,18,229,3
 2026,regular,00-0040014,Kyle McCord,QB,MIA,5,174,95,1006,3,3,10,42,1,0,0,0,0
 2026,regular,00-0039880,Malik Washington,WR,MIA,11,1,1,34,1,0,11,49,0,59,41,443,1
-2026,regular,00-0038128,Malik Willis,QB,MIA,9,223,130,1506,7,6,43,270,3,0,0,0,0
-2026,regular,00-0040198,Ollie Gordon II,RB,MIA,11,0,0,0,0,0,161,705,4,27,22,112,0
+2026,regular,00-0038128,Malik Willis,QB,MIA,10,253,147,1739,7,8,43,270,3,0,0,0,0
+2026,regular,00-0040198,Ollie Gordon II,RB,MIA,12,0,0,0,0,0,177,767,5,31,25,118,0
 2026,regular,00-0038824,Ryan Miller,WR,MIA,3,0,0,0,0,0,0,0,0,4,3,92,1
 2026,regular,00-0041579,Seydou Traore,TE,MIA,6,0,0,0,0,0,0,0,0,1,0,0,0
 2026,regular,00-0041524,Will Kacmarek,TE,MIA,11,0,0,0,0,0,0,0,0,15,8,68,0
@@ -19443,43 +19448,43 @@ season,game_type,player_id,player,position,team,games,pass_att,completions,pass_
 2026,regular,00-0035229,T.J. Hockenson,TE,MIN,14,0,0,0,0,0,0,0,0,86,67,658,5
 2026,regular,00-0040154,Tai Felton,WR,MIN,11,0,0,0,0,0,2,33,0,30,17,157,0
 2026,regular,00-0035676,A.J. Brown,WR,NE,4,0,0,0,0,0,0,0,0,26,11,128,0
-2026,regular,00-0041123,Behren Morton,QB,NE,1,0,0,0,0,0,3,-3,0,0,0,0,0
+2026,regular,00-0041123,Behren Morton,QB,NE,2,1,0,0,0,0,3,-3,0,0,0,0,0
 2026,regular,00-0038564,Cameron Latu,TE,NE,7,0,0,0,0,0,0,0,0,0,0,0,0
-2026,regular,00-0040556,Corey Kiner,RB,NE,14,0,0,0,0,0,83,346,1,2,2,16,0
-2026,regular,00-0038621,DeMario Douglas,WR,NE,14,0,0,0,0,0,1,2,0,65,44,608,4
+2026,regular,00-0040556,Corey Kiner,RB,NE,15,0,0,0,0,0,92,370,1,2,2,16,0
+2026,regular,00-0038621,DeMario Douglas,WR,NE,15,0,0,0,0,0,1,2,0,68,45,611,4
 2026,regular,00-0039851,Drake Maye,QB,NE,10,276,181,2330,18,11,48,230,3,0,0,0,0
-2026,regular,00-0040563,Efton Chism III,WR,NE,10,1,1,16,0,0,1,2,0,27,20,200,2
+2026,regular,00-0040563,Efton Chism III,WR,NE,11,1,1,16,0,0,1,2,0,28,21,203,2
 2026,regular,00-0041395,Eli Raridon,TE,NE,12,0,0,0,0,0,0,0,0,40,25,436,4
-2026,regular,00-0033090,Hunter Henry,TE,NE,14,0,0,0,0,0,0,0,0,59,49,537,4
-2026,regular,00-0040131,Kyle Williams,WR,NE,13,0,0,0,0,0,1,11,0,21,8,202,2
-2026,regular,00-0040568,Lan Larison,RB,NE,8,0,0,0,0,0,9,24,0,6,4,24,1
+2026,regular,00-0033090,Hunter Henry,TE,NE,15,0,0,0,0,0,0,0,0,62,51,554,4
+2026,regular,00-0040131,Kyle Williams,WR,NE,14,0,0,0,0,0,1,11,0,21,8,202,2
+2026,regular,00-0040568,Lan Larison,RB,NE,9,0,0,0,0,0,11,46,0,6,4,24,1
 2026,regular,00-0033555,Mack Hollins,WR,NE,10,0,0,0,0,0,1,-1,0,56,38,414,2
 2026,regular,00-0036187,Reggie Gilliam,RB,NE,4,0,0,0,0,0,0,0,0,3,2,10,0
-2026,regular,00-0036875,Rhamondre Stevenson,RB,NE,14,0,0,0,0,0,179,719,5,54,43,358,3
-2026,regular,00-0037816,Romeo Doubs,WR,NE,9,0,0,0,0,0,0,0,0,36,22,371,3
+2026,regular,00-0036875,Rhamondre Stevenson,RB,NE,15,0,0,0,0,0,185,744,5,58,47,377,3
+2026,regular,00-0037816,Romeo Doubs,WR,NE,10,0,0,0,0,0,0,0,0,38,23,378,3
 2026,regular,00-0041314,Tanner Arkin,TE,NE,2,0,0,0,0,0,0,0,0,0,0,0,0
-2026,regular,00-0038476,Tommy DeVito,QB,NE,7,148,91,1003,7,4,18,69,0,0,0,0,0
+2026,regular,00-0038476,Tommy DeVito,QB,NE,8,161,100,1052,7,4,18,69,0,0,0,0,0
 2026,regular,00-0040734,TreVeyon Henderson,RB,NE,6,0,0,0,0,0,52,203,1,7,5,45,0
-2026,regular,00-0033906,Alvin Kamara,RB,NO,13,0,0,0,0,0,55,165,3,43,33,190,3
-2026,regular,00-0039373,Audric Estime,RB,NO,6,0,0,0,0,0,56,270,3,4,4,26,0
+2026,regular,00-0033906,Alvin Kamara,RB,NO,14,0,0,0,0,0,57,174,3,44,34,214,4
+2026,regular,00-0039373,Audric Estime,RB,NO,7,0,0,0,0,0,71,349,5,7,7,34,0
 2026,regular,00-0041099,Barion Brown,WR,NO,11,0,0,0,0,0,5,0,0,5,5,114,0
 2026,regular,00-0041067,Bryce Lance,WR,NO,11,0,0,0,0,0,0,0,0,24,9,78,1
 2026,regular,00-0041326,CJ Donaldson,RB,NO,7,0,0,0,0,0,18,86,0,10,8,22,0
 2026,regular,00-0038979,Cedric Tillman,WR,NO,1,0,0,0,0,0,0,0,0,1,1,2,0
-2026,regular,00-0037239,Chris Olave,WR,NO,14,0,0,0,0,0,0,0,0,137,86,1254,4
-2026,regular,00-0039424,Devaughn Vele,WR,NO,14,0,0,0,0,0,0,0,0,78,53,543,5
-2026,regular,00-0038740,Jalen Cropper,WR,NO,3,0,0,0,0,0,0,0,0,0,0,0,0
-2026,regular,00-0041029,Jordyn Tyson,WR,NO,7,1,0,0,0,0,1,4,0,39,28,256,1
-2026,regular,00-0036040,Juwan Johnson,TE,NO,13,0,0,0,0,0,0,0,0,63,43,445,4
+2026,regular,00-0037239,Chris Olave,WR,NO,15,0,0,0,0,0,0,0,0,142,89,1333,5
+2026,regular,00-0039424,Devaughn Vele,WR,NO,15,0,0,0,0,0,0,0,0,80,55,559,5
+2026,regular,00-0038740,Jalen Cropper,WR,NO,4,0,0,0,0,0,0,0,0,0,0,0,0
+2026,regular,00-0041029,Jordyn Tyson,WR,NO,8,1,0,0,0,0,1,4,0,49,34,342,1
+2026,regular,00-0036040,Juwan Johnson,TE,NO,14,0,0,0,0,0,0,0,0,64,44,487,5
 2026,regular,00-0038551,Kendre Miller,RB,NO,6,0,0,0,0,0,57,159,2,13,9,37,0
 2026,regular,00-0037231,Kevin Austin Jr.,WR,NO,1,0,0,0,0,0,0,0,0,1,1,7,0
-2026,regular,00-0035644,Noah Fant,TE,NO,13,0,0,0,0,0,0,0,0,34,20,151,4
-2026,regular,00-0041041,Oscar Delp,TE,NO,10,0,0,0,0,0,0,0,0,8,7,48,0
-2026,regular,00-0039376,Spencer Rattler,QB,NO,4,95,60,682,5,4,12,57,2,1,1,-2,0
-2026,regular,00-0036973,Travis Etienne,RB,NO,9,0,0,0,0,0,107,451,2,32,26,144,0
+2026,regular,00-0035644,Noah Fant,TE,NO,14,0,0,0,0,0,0,0,0,35,21,187,4
+2026,regular,00-0041041,Oscar Delp,TE,NO,11,0,0,0,0,0,0,0,0,9,7,48,0
+2026,regular,00-0039376,Spencer Rattler,QB,NO,5,122,78,975,8,4,13,65,2,1,1,-2,0
+2026,regular,00-0036973,Travis Etienne,RB,NO,10,0,0,0,0,0,121,506,2,33,27,146,0
 2026,regular,00-0039518,Treyton Welch,TE,NO,2,0,0,0,0,0,0,0,0,1,0,0,0
 2026,regular,00-0040743,Tyler Shough,QB,NO,11,423,274,2633,17,9,47,238,2,0,0,0,0
-2026,regular,00-0038040,Zamir White,RB,NO,2,0,0,0,0,0,1,5,0,0,0,0,0
+2026,regular,00-0038040,Zamir White,RB,NO,3,0,0,0,0,0,1,5,0,0,0,0,0
 2026,regular,00-0034419,Braxton Berrios,WR,NYG,4,0,0,0,0,0,0,0,0,1,0,0,0
 2026,regular,00-0040715,Cam Skattebo,RB,NYG,11,0,0,0,0,0,172,745,5,27,20,156,0
 2026,regular,00-0038576,Charlie Jones,WR,NYG,6,0,0,0,0,0,0,0,0,3,2,66,0
@@ -19503,23 +19508,23 @@ season,game_type,player_id,player,position,team,games,pass_att,completions,pass_
 2026,regular,00-0040225,Thomas Fidone II,TE,NYG,4,0,0,0,0,0,0,0,0,4,2,37,0
 2026,regular,00-0039384,Tyrone Tracy Jr.,RB,NYG,9,0,0,0,0,0,35,112,3,9,7,70,1
 2026,regular,00-0038496,Xavier Gipson,WR,NYG,5,0,0,0,0,0,3,57,1,3,3,31,0
-2026,regular,00-0039890,Adonai Mitchell,WR,NYJ,10,0,0,0,0,0,0,0,0,57,27,469,3
+2026,regular,00-0039890,Adonai Mitchell,WR,NYJ,11,0,0,0,0,0,0,0,0,57,27,469,3
 2026,regular,00-0040582,Arian Smith,WR,NYJ,2,0,0,0,0,0,0,0,0,1,0,0,0
-2026,regular,00-0039794,Braelon Allen,RB,NYJ,14,0,0,0,0,0,197,915,4,34,26,158,0
-2026,regular,00-0038120,Breece Hall,RB,NYJ,9,0,0,0,0,0,132,455,1,32,24,233,1
-2026,regular,00-0041056,Cade Klubnik,QB,NYJ,2,22,13,179,1,1,3,26,0,0,0,0,0
-2026,regular,00-0037740,Garrett Wilson,WR,NYJ,13,0,0,0,0,0,0,0,0,103,66,889,4
-2026,regular,00-0030565,Geno Smith,QB,NYJ,14,397,265,3077,19,4,32,81,0,0,0,0,0
+2026,regular,00-0039794,Braelon Allen,RB,NYJ,15,0,0,0,0,0,217,1020,5,35,27,183,0
+2026,regular,00-0038120,Breece Hall,RB,NYJ,10,0,0,0,0,0,153,520,1,35,26,248,1
+2026,regular,00-0041056,Cade Klubnik,QB,NYJ,3,49,31,439,3,1,4,33,0,0,0,0,0
+2026,regular,00-0037740,Garrett Wilson,WR,NYJ,14,0,0,0,0,0,0,0,0,111,73,1015,5
+2026,regular,00-0030565,Geno Smith,QB,NYJ,15,400,268,3112,20,4,32,81,0,0,0,0,0
 2026,regular,00-0039798,Isaiah Davis,RB,NYJ,13,0,0,0,0,0,15,44,0,6,5,68,0
-2026,regular,00-0039451,Isaiah Williams,WR,NYJ,13,0,0,0,0,0,5,22,0,24,17,198,2
+2026,regular,00-0039451,Isaiah Williams,WR,NYJ,14,0,0,0,0,0,5,22,0,25,18,220,3
 2026,regular,00-0040405,Jamaal Pritchett,WR,NYJ,1,0,0,0,0,0,0,0,0,0,0,0,0
 2026,regular,00-0037755,Jelani Woods,TE,NYJ,6,0,0,0,0,0,0,0,0,5,4,39,0
 2026,regular,00-0037805,Jeremy Ruckert,TE,NYJ,7,0,0,0,0,0,0,0,0,12,11,98,1
-2026,regular,00-0036842,Kene Nwangwu,RB,NYJ,8,0,0,0,0,0,0,0,0,0,0,0,0
-2026,regular,00-0041032,Kenyon Sadiq,TE,NYJ,14,0,0,0,0,0,1,3,1,44,33,349,2
+2026,regular,00-0036842,Kene Nwangwu,RB,NYJ,9,0,0,0,0,0,0,0,0,0,0,0,0
+2026,regular,00-0041032,Kenyon Sadiq,TE,NYJ,15,0,0,0,0,0,1,3,1,49,37,379,2
 2026,regular,00-0041267,Malik McClain,WR,NYJ,6,0,0,0,0,0,0,0,0,0,0,0,0
-2026,regular,00-0040736,Mason Taylor,TE,NYJ,11,0,0,0,0,0,0,0,0,42,34,343,3
-2026,regular,00-0041511,Omar Cooper Jr.,WR,NYJ,6,0,0,0,0,0,0,0,0,30,24,339,2
+2026,regular,00-0040736,Mason Taylor,TE,NYJ,12,0,0,0,0,0,0,0,0,45,36,358,3
+2026,regular,00-0041511,Omar Cooper Jr.,WR,NYJ,7,0,0,0,0,0,0,0,0,34,28,401,3
 2026,regular,00-0032385,Sterling Shepard,WR,NYJ,3,0,0,0,0,0,0,0,0,4,3,27,2
 2026,regular,00-0033375,Tim Patrick,WR,NYJ,4,0,0,0,0,0,0,0,0,7,4,46,0
 2026,regular,00-0036265,AJ Dillon,RB,PHI,2,0,0,0,0,0,14,44,0,6,3,30,0
@@ -19552,21 +19557,23 @@ season,game_type,player_id,player,position,team,games,pass_att,completions,pass_
 2026,regular,00-0036862,Ben Skowronek,WR,PIT,5,0,0,0,0,0,0,0,0,5,4,32,1
 2026,regular,00-0037382,Brandon Johnson,WR,PIT,1,0,0,0,0,0,0,0,0,1,1,9,0
 2026,regular,00-0036775,Brandon Smith,WR,PIT,3,0,0,0,0,0,0,0,0,5,4,39,0
-2026,regular,00-0035640,DK Metcalf,WR,PIT,14,0,0,0,0,0,1,11,0,98,52,687,3
-2026,regular,00-0038558,Darnell Washington,TE,PIT,13,0,0,0,0,0,0,0,0,40,26,351,3
+2026,regular,00-0035640,DK Metcalf,WR,PIT,15,0,0,0,0,0,1,11,0,109,56,734,3
+2026,regular,00-0038558,Darnell Washington,TE,PIT,14,0,0,0,0,0,0,0,0,43,29,380,3
+2026,regular,00-0041565,Drew Allar,QB,PIT,1,7,6,62,0,1,1,3,1,0,0,0,0
 2026,regular,00-0041490,Eli Heidenreich,RB,PIT,2,0,0,0,0,0,0,0,0,0,0,0,0
-2026,regular,00-0041489,Germie Bernard,WR,PIT,13,0,0,0,0,0,3,10,0,72,49,461,1
-2026,regular,00-0037228,Jaylen Warren,RB,PIT,14,0,0,0,0,0,199,917,2,57,41,377,1
+2026,regular,00-0041489,Germie Bernard,WR,PIT,14,0,0,0,0,0,3,10,0,78,52,514,1
+2026,regular,00-0037228,Jaylen Warren,RB,PIT,15,0,0,0,0,0,212,940,2,58,42,385,1
 2026,regular,00-0041397,Kaden Wetjen,WR,PIT,9,0,0,0,0,0,0,0,0,0,0,0,0
-2026,regular,00-0038409,Lew Nichols III,RB,PIT,11,0,0,0,0,0,10,52,0,1,1,2,0
+2026,regular,00-0038409,Lew Nichols III,RB,PIT,12,0,0,0,0,0,11,56,0,1,1,2,0
 2026,regular,00-0034771,Mason Rudolph,QB,PIT,7,121,75,870,2,2,17,37,1,0,0,0,0
-2026,regular,00-0040618,Max Hurleman,WR,PIT,5,0,0,0,0,0,0,0,0,12,9,128,1
-2026,regular,00-0036252,Michael Pittman,WR,PIT,7,0,0,0,0,0,0,0,0,20,12,131,0
+2026,regular,00-0040618,Max Hurleman,WR,PIT,6,0,0,0,0,0,0,0,0,14,10,136,1
+2026,regular,00-0036252,Michael Pittman,WR,PIT,8,0,0,0,0,0,0,0,0,21,13,135,0
 2026,regular,00-0036894,Pat Freiermuth,TE,PIT,14,0,0,0,0,0,8,8,1,59,46,432,6
-2026,regular,00-0036139,Rico Dowdle,RB,PIT,11,0,0,0,0,0,87,332,1,33,27,132,0
-2026,regular,00-0033757,Robert Tonyan,TE,PIT,4,0,0,0,0,0,0,0,0,4,3,11,0
-2026,regular,00-0039739,Roman Wilson,WR,PIT,10,0,0,0,0,0,0,0,0,36,20,319,2
+2026,regular,00-0036139,Rico Dowdle,RB,PIT,12,0,0,0,0,0,94,352,1,37,28,143,0
+2026,regular,00-0033757,Robert Tonyan,TE,PIT,5,0,0,0,0,0,0,0,0,6,3,11,0
+2026,regular,00-0039739,Roman Wilson,WR,PIT,11,0,0,0,0,0,0,0,0,39,22,337,2
 2026,regular,00-0035594,Travis Homer,RB,PIT,6,0,0,0,0,0,6,15,0,0,0,0,0
+2026,regular,00-0040203,Will Howard,QB,PIT,1,26,10,116,0,4,2,0,0,0,0,0,0
 2026,regular,00-0039793,AJ Barner,TE,SEA,15,0,0,0,0,0,12,13,5,57,38,349,1
 2026,regular,00-0038488,Brady Russell,RB,SEA,11,0,0,0,0,0,0,0,0,3,3,40,0
 2026,regular,00-0033908,Cooper Kupp,WR,SEA,15,0,0,0,0,0,0,0,0,52,36,382,6
@@ -19603,23 +19610,24 @@ season,game_type,player_id,player,position,team,games,pass_att,completions,pass_
 2026,regular,00-0036887,Luke Farrell,TE,SF,11,0,0,0,0,0,0,0,0,11,7,63,1
 2026,regular,00-0036972,Mac Jones,QB,SF,5,36,19,230,2,1,16,10,0,0,0,0,0
 2026,regular,00-0031408,Mike Evans,WR,SF,11,0,0,0,0,0,0,0,0,70,45,746,4
-2026,regular,00-0034855,Baker Mayfield,QB,TB,11,329,208,2139,11,9,36,188,2,0,0,0,0
-2026,regular,00-0041094,Bauer Sharp,TE,TB,12,0,0,0,0,0,0,0,0,11,8,104,0
+2026,regular,00-0034855,Baker Mayfield,QB,TB,12,359,231,2351,12,9,39,204,2,0,0,0,0
+2026,regular,00-0041094,Bauer Sharp,TE,TB,13,0,0,0,0,0,0,0,0,12,9,104,0
 2026,regular,00-0039361,Bucky Irving,RB,TB,13,0,0,0,0,0,247,1170,10,41,34,194,2
-2026,regular,00-0038129,Cade Otton,TE,TB,13,0,0,0,0,0,0,0,0,64,44,434,1
-2026,regular,00-0033921,Chris Godwin Jr.,WR,TB,13,0,0,0,0,0,4,30,0,55,41,345,0
+2026,regular,00-0038129,Cade Otton,TE,TB,14,0,0,0,0,0,0,0,0,66,46,460,1
+2026,regular,00-0033921,Chris Godwin Jr.,WR,TB,14,0,0,0,0,0,5,42,0,60,44,391,0
+2026,regular,00-0035567,Craig Reynolds,RB,TB,1,0,0,0,0,0,0,0,0,0,0,0,0
 2026,regular,00-0035359,David Sills,WR,TB,2,0,0,0,0,0,0,0,0,0,0,0,0
-2026,regular,00-0040129,Emeka Egbuka,WR,TB,12,1,0,0,0,0,3,12,1,84,52,487,3
+2026,regular,00-0040129,Emeka Egbuka,WR,TB,13,1,0,0,0,0,3,12,1,93,60,576,4
 2026,regular,00-0039855,Jalen McMillan,WR,TB,4,0,0,0,0,0,0,0,0,14,5,47,1
 2026,regular,00-0041251,Jalon Daniels,QB,TB,5,98,60,501,3,5,22,123,0,1,1,-3,0
-2026,regular,00-0040429,Josh Williams,RB,TB,4,0,0,0,0,0,2,7,0,8,7,82,0
+2026,regular,00-0040429,Josh Williams,RB,TB,5,0,0,0,0,0,6,12,0,8,7,82,0
 2026,regular,00-0039589,Kameron Johnson,WR,TB,12,0,0,0,0,0,0,0,0,2,1,3,0
 2026,regular,00-0036919,Kenny Gainwell,RB,TB,11,0,0,0,0,0,67,321,0,30,23,187,1
 2026,regular,00-0037311,Ko Kieft,TE,TB,6,0,0,0,0,0,0,0,0,0,0,0,0
 2026,regular,00-0039050,Payne Durham,TE,TB,6,0,0,0,0,0,0,0,0,4,3,16,0
-2026,regular,00-0038951,Sean Tucker,RB,TB,9,0,0,0,0,0,40,197,4,3,1,9,0
-2026,regular,00-0041048,Ted Hurst III,WR,TB,13,0,0,0,0,0,0,0,0,56,30,411,5
-2026,regular,00-0040237,Tez Johnson,WR,TB,14,0,0,0,0,0,6,18,0,32,18,324,1
+2026,regular,00-0038951,Sean Tucker,RB,TB,10,0,0,0,0,0,70,322,5,7,4,13,0
+2026,regular,00-0041048,Ted Hurst III,WR,TB,14,0,0,0,0,0,0,0,0,64,35,462,5
+2026,regular,00-0040237,Tez Johnson,WR,TB,15,0,0,0,0,0,6,18,0,33,19,320,1
 2026,regular,00-0034837,Calvin Ridley,WR,TEN,10,0,0,0,0,0,0,0,0,23,13,180,1
 2026,regular,00-0040676,Cam Ward,QB,TEN,14,455,304,3005,17,6,53,245,5,0,0,0,0
 2026,regular,00-0041438,Carnell Tate,WR,TEN,12,0,0,0,0,0,0,0,0,88,59,932,4
