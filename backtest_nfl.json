@@ -633,7 +633,7 @@
    "RB": {
     "rush_yds": {
      "n": 1220,
-     "mae_formula": 20.2003,
+     "mae_formula": 20.2006,
      "mae_season_to_date_avg": 19.9646
     },
     "rush_td": {
@@ -654,18 +654,18 @@
    },
    "WR/TE": {
     "rec": {
-     "n": 2994,
-     "mae_formula": 1.3319,
-     "mae_season_to_date_avg": 1.3738
+     "n": 2995,
+     "mae_formula": 1.3315,
+     "mae_season_to_date_avg": 1.3733
     },
     "rec_yds": {
-     "n": 2994,
-     "mae_formula": 19.1869,
-     "mae_season_to_date_avg": 19.9049
+     "n": 2995,
+     "mae_formula": 19.1809,
+     "mae_season_to_date_avg": 19.8981
     },
     "rec_td": {
-     "n": 2994,
-     "mae_formula": 0.2908,
+     "n": 2995,
+     "mae_formula": 0.2907,
      "mae_season_to_date_avg": 0.2914
     }
    }
