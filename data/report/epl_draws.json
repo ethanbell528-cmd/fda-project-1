@@ -267,47 +267,47 @@
   {
    "season": 2026,
    "label": "2026-27",
-   "draw": 0.294118,
-   "home": 0.423529,
-   "away": 0.282353,
-   "games": 170
+   "draw": 0.294444,
+   "home": 0.405556,
+   "away": 0.3,
+   "games": 180
   }
  ],
  "buckets": [
   {
    "bucket": "0–10 pts",
-   "games": 2018,
-   "actual": 0.308226,
-   "implied": 0.28693,
-   "z": 2.114983
+   "games": 2019,
+   "actual": 0.308073,
+   "implied": 0.286913,
+   "z": 2.102055
   },
   {
    "bucket": "10–20 pts",
-   "games": 1842,
-   "actual": 0.290988,
-   "implied": 0.283507,
-   "z": 0.712436
+   "games": 1844,
+   "actual": 0.291215,
+   "implied": 0.283494,
+   "z": 0.73562
   },
   {
    "bucket": "20–30 pts",
-   "games": 1585,
-   "actual": 0.253628,
-   "implied": 0.273977,
-   "z": -1.816483
+   "games": 1586,
+   "actual": 0.254098,
+   "implied": 0.273969,
+   "z": -1.774308
   },
   {
    "bucket": "30–40 pts",
-   "games": 1457,
-   "actual": 0.248456,
-   "implied": 0.258867,
-   "z": -0.907314
+   "games": 1460,
+   "actual": 0.247945,
+   "implied": 0.258851,
+   "z": -0.951422
   },
   {
    "bucket": "40–50 pts",
-   "games": 1105,
-   "actual": 0.224434,
-   "implied": 0.239046,
-   "z": -1.138835
+   "games": 1108,
+   "actual": 0.224729,
+   "implied": 0.238999,
+   "z": -1.11379
   },
   {
    "bucket": "50–60 pts",
@@ -324,13 +324,13 @@
    "z": -1.118757
   }
  ],
- "draw_rate": 0.25602,
- "home_rate": 0.45588,
- "away_rate": 0.2881,
- "matches": 12874,
- "odds_matches": 10048,
- "implied_draw": 0.253096,
- "actual_draw_odds": 0.248806,
+ "draw_rate": 0.256054,
+ "home_rate": 0.455604,
+ "away_rate": 0.288342,
+ "matches": 12884,
+ "odds_matches": 10058,
+ "implied_draw": 0.25309,
+ "actual_draw_odds": 0.248857,
  "first": "1993-94",
  "last": "2026-27"
 }
