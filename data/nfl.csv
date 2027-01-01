@@ -19389,3 +19389,5 @@ game_id,date,season,season_label,sport,game_type,team,opponent,home_away,score_f
 2026_16_TEN_LV,2026-12-27,2026,2026,nfl,regular,LV,TEN,H,16,10,W,6,26,REG,-2.5,52.5,-141.0,,,0.5628,cover,under,1.0
 2026_16_NYG_DET,2026-12-28,2026,2026,nfl,regular,NYG,DET,A,10,17,L,-7,27,REG,7.0,50.5,287.0,,,0.2483,push,under,0.0
 2026_16_NYG_DET,2026-12-28,2026,2026,nfl,regular,DET,NYG,H,17,10,W,7,27,REG,-7.0,50.5,-359.0,,,0.7517,push,under,1.0
+2026_17_BAL_CIN,2026-12-31,2026,2026,nfl,regular,BAL,CIN,A,30,37,L,-7,67,OT,10.5,52.5,437.0,,,0.179,cover,over,0.0
+2026_17_BAL_CIN,2026-12-31,2026,2026,nfl,regular,CIN,BAL,H,37,30,W,7,67,OT,-10.5,52.5,-586.0,,,0.821,miss,over,1.0
